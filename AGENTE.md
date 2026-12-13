@@ -32,3 +32,10 @@ Objetivo: publicar **1 Reels por dia** no Instagram @10diasparaoabdomen, em hor�
 Erros na prancha · 500 abdominais por dia não adiantam · Gordura localizada é mito · Sono e barriga · Refrigerante vs água ·
 Dead bug explicado · Dia 1 vs Dia 10 · Inchaço x gordura · Postura e barriga · Treino de 15 min no intervalo do trabalho ·
 Pneuzinho tenta sabotar a dieta · Russian twist certo e errado · O que fazer depois dos 10 dias · Mito: suar mais queima mais
+
+## Vozes (obrigatório)
+- Motor: Piper TTS (`pip install piper-tts`) + voz pt-BR baixada de
+  https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-pt-br-edresson-low.tar.gz
+- Timbres: Zé (+1 semitom), Pneuzinho (+7, voz fininha e engraçada), Guia/narrador (-3). Ver `estudio/voz/falas.py`.
+- Escreva "dez" em vez de "10" nas falas. Gere as falas ANTES e cronometre os balões pela duração de cada áudio.
+- Mixe com `estudio/voz/mixar.py` (música abaixa sozinha quando alguém fala). Ajuste a tabela de tempos `V` e `CUTS`.
