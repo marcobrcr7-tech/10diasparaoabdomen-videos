@@ -10,6 +10,7 @@ Objetivo: publicar **1 Reels por dia** no Instagram @10diasparaoabdomen, em hor�
 - UI: `bubble`, `title`, `pill`, `bg`, `floor`, `mat`, `wipe`, `shadow`.
 
 ## Rotina diária
+0. **Leia `estrategia/briefing-atual.md` primeiro.** Se a "Data de validade" for hoje, siga o briefing do Estrategista (tema, gancho, estrutura, duração, legenda, hashtags, primeiro comentário, formato e horário) — ele tem prioridade sobre a pauta e os horários deste manual, mas nunca sobre as regras de honestidade. Se não existir briefing de hoje, siga este manual normalmente. No `episodios/epNNN.md`, registre qual briefing usou e o que não deu para aplicar.
 1. Veja o próximo número em `episodios/` e os temas já usados (não repita tema nos últimos 14 dias).
 2. Escolha um tema da pauta abaixo (ou um novo, alinhado ao guia; NUNCA prometa abdômen trincado em 10 dias nem perda de gordura localizada).
 3. Copie `estudio/ep001.html` para `estudio/epNNN.html` e reescreva **só** a função `draw(t)` e `CUTS` com o novo roteiro (15–30 s).
