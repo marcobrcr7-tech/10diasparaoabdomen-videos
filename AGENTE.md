@@ -39,3 +39,9 @@ Pneuzinho tenta sabotar a dieta · Russian twist certo e errado · O que fazer d
 - Timbres: Zé (+1 semitom), Pneuzinho (+7, voz fininha e engraçada), Guia/narrador (-3). Ver `estudio/voz/falas.py`.
 - Escreva "dez" em vez de "10" nas falas. Gere as falas ANTES e cronometre os balões pela duração de cada áudio.
 - Mixe com `estudio/voz/mixar.py` (música abaixa sozinha quando alguém fala). Ajuste a tabela de tempos `V` e `CUTS`.
+
+## Voz ElevenLabs (preferencial, quando a chave estiver no ambiente)
+- Voz escolhida pelo dono: voice_id `nttpiX4gdPfWKzBEKOzX` (https://elevenlabs.io/voices/nttpiX4gdPfWKzBEKOzX).
+- POST https://api.elevenlabs.io/v1/text-to-speech/nttpiX4gdPfWKzBEKOzX?output_format=mp3_44100_128
+  body {"text": "...", "model_id": "eleven_multilingual_v2"} — a chave é injetada pelo proxy (Network secret, header xi-api-key).
+- Diferencie os personagens mudando o tom com ffmpeg (como em falas.py) ou com voice_settings. Se a API falhar, use o Piper.
