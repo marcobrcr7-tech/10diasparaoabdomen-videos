@@ -41,8 +41,15 @@ Pneuzinho tenta sabotar a dieta · Russian twist certo e errado · O que fazer d
 - Escreva "dez" em vez de "10" nas falas. Gere as falas ANTES e cronometre os balões pela duração de cada áudio.
 - Mixe com `estudio/voz/mixar.py` (música abaixa sozinha quando alguém fala). Ajuste a tabela de tempos `V` e `CUTS`.
 
-## Voz ElevenLabs (preferencial, quando a chave estiver no ambiente)
-- Voz escolhida pelo dono: voice_id `nttpiX4gdPfWKzBEKOzX` (https://elevenlabs.io/voices/nttpiX4gdPfWKzBEKOzX).
-- POST https://api.elevenlabs.io/v1/text-to-speech/nttpiX4gdPfWKzBEKOzX?output_format=mp3_44100_128
-  body {"text": "...", "model_id": "eleven_multilingual_v2"} — a chave é injetada pelo proxy (Network secret, header xi-api-key).
-- Diferencie os personagens mudando o tom com ffmpeg (como em falas.py) ou com voice_settings. Se a API falhar, use o Piper.
+## Voz ElevenLabs (preferencial) — via conector Elevenlabs_MCP
+Voz escolhida pelo dono: **Pedro – Expressive Brazilian Portuguese**, voice_id `nttpiX4gdPfWKzBEKOzX`. Modelo `eleven_v4`.
+1. Para cada fala: `creative_generate_speech(prompt=<fala>, model_id="eleven_v4", voice_id="nttpiX4gdPfWKzBEKOzX", generations_count=1)`.
+   Use UM flow_id para todas as falas do episódio. Nunca repita uma chamada para "tentar de novo" (cobra créditos).
+2. Faça polling com `creative_get_flow_run_status` até `all_completed`; pegue `media[].url` e baixe com curl
+   (host elevenlabsusercontent.com já liberado no ambiente). Converta para wav 44,1 kHz mono com ffmpeg.
+3. Personagens com a mesma voz, timbres diferentes (ffmpeg asetrate/atempo como em falas.py):
+   Zé 0 semitons · Pneuzinho +4 (mais fininho e debochado) · Guia/narrador -2.
+   O eleven_v4 aceita tags de emoção no texto: ex. Pneuzinho "[laughs] Pode continuar...", Guia "[confident] ...".
+4. Use `words[]` (tempos de cada palavra) e `duration_secs` para cronometrar balões e cortes.
+5. Custo ≈ 80 créditos por fala curta: mantenha o episódio com no máximo ~12 falas. Se o conector falhar
+   ou acabar o crédito, use o Piper (seção "Vozes") e registre isso no epNNN.md.
