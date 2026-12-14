@@ -1,14 +1,18 @@
 # Briefing 2026-12-14
 Data de validade: 2026-12-14   (o Publicador só usa se for a data de hoje)
 Tema: Pneuzinho #3 — "3 erros na prancha" (erro mais comum → jeito certo). Tema novo (não usado nos últimos 14 dias), útil e salvável.
-Por quê (dados): Metricool, Reels de 29/11 a 13/12 (blogId 8820160): só 1 Reel com dados — EP001 (38 s, postado 13/12 02:46):
-  46 visualizações, 40 de alcance, 1 curtida, 0 comentários, 0 salvamentos, 0 compartilhamentos, tempo médio assistido 14,2 s (~37% de 38 s),
-  taxa de pulo (skip rate) 68,3% → 2 de cada 3 pessoas saíram nos primeiros segundos. O gancho do EP001 era só texto parado por 6,7 s.
-  Conta toda (13/12): 5 conteúdos (2 Reels + 3 posts do feed + 0 stories); os 3 posts do feed e o Reel "Curso no link da bio menos de 40R$" têm 0 visualizações; 0 seguidores ganhos.
-  EP002 (28 s, mito dos 500 abdominais) vai ao ar hoje 13/12 às 18:00 — ainda sem dados. Amostra insuficiente para concluir tema/gancho vencedor;
-  a única conclusão firme é: o começo precisa prender mais rápido e o vídeo precisa ser mais curto.
-  Melhor horário (getBestTimeToPostByNetwork, segunda 14/12, America/Sao_Paulo): 10h = 5528 (pico), 11h = 5117, 12h = 4994, 18h = 4206.
-  Tendências da semana: não verificado.
+Por quê (dados): Metricool atualizado em 14/12 06:20 (Reels de 30/11 a 14/12, blogId 8820160, America/Sao_Paulo):
+  EP001 (38 s, 13/12 02:46): 46 visualizações, 40 de alcance, 1 curtida, 0 comentários, 0 salvamentos, 0 compartilhamentos,
+  tempo médio assistido 14,2 s (~37% de 38 s), taxa de pulo 68,3% → 2 de cada 3 saíram nos primeiros 3 s (gancho era texto parado por 6,7 s).
+  Reel "Curso no link da bio menos de 40R$" (13/12 01:32): 0 visualizações.
+  EP002 (28 s, 500 abdominais) FOI publicado em 13/12 18:00 (status PUBLISHED no planejador, instagram.com/reel/Dg5zQO1S9PD),
+  mas o Metricool ainda não sincronizou as métricas dele → sem dados para comparar. Não concluir nada sobre o EP002 hoje.
+  Conta toda (13/12): 5 conteúdos = 2 Reels + 3 posts do feed + 0 stories; 14/12: 0 seguidores ganhos, 0 perdidos, 0 stories.
+  Amostra ainda insuficiente para escolher tema/gancho vencedor; a única conclusão firme continua: começo mais rápido e vídeo mais curto.
+  Melhor horário (getBestTimeToPostByNetwork): segunda 14/12 — 10h = 5528 (pico), 11h = 5117, 12h = 4994, 18h = 4206;
+  terça 15/12 — 10h = 4942, 18h = 4788 (picos quase empatados).
+  Tendências da semana (Reels fitness/humor BR, áudios em alta): não verificado (busca só trouxe artigos genéricos de 2026;
+  o que eles reforçam — salvamento para tutorial/checklist, legenda com palavra-chave para busca, máx. 5 hashtags — já está no plano).
 Gancho (texto na tela nos primeiros 1,5 s): "PARE DE FAZER PRANCHA ASSIM ❌" — já no quadro 0, com o Zé JÁ em prancha errada (quadril caído) e o Pneuzinho rindo ao lado. Nada de tela só com título.
 Primeira fala: Pneuzinho (0,2 s): "Isso aí não é prancha, é rede de dormir!" 
 Estrutura cena a cena (com segundos):
