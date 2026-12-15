@@ -1,41 +1,43 @@
-# Briefing 2026-12-14
-Data de validade: 2026-12-14   (o Publicador só usa se for a data de hoje)
-Tema: Pneuzinho #3 — "3 erros na prancha" (erro mais comum → jeito certo). Tema novo (não usado nos últimos 14 dias), útil e salvável.
-Por quê (dados): Metricool atualizado em 14/12 06:20 (Reels de 30/11 a 14/12, blogId 8820160, America/Sao_Paulo):
-  EP001 (38 s, 13/12 02:46): 46 visualizações, 40 de alcance, 1 curtida, 0 comentários, 0 salvamentos, 0 compartilhamentos,
-  tempo médio assistido 14,2 s (~37% de 38 s), taxa de pulo 68,3% → 2 de cada 3 saíram nos primeiros 3 s (gancho era texto parado por 6,7 s).
-  Reel "Curso no link da bio menos de 40R$" (13/12 01:32): 0 visualizações.
-  EP002 (28 s, 500 abdominais) FOI publicado em 13/12 18:00 (status PUBLISHED no planejador, instagram.com/reel/Dg5zQO1S9PD),
-  mas o Metricool ainda não sincronizou as métricas dele → sem dados para comparar. Não concluir nada sobre o EP002 hoje.
-  Conta toda (13/12): 5 conteúdos = 2 Reels + 3 posts do feed + 0 stories; 14/12: 0 seguidores ganhos, 0 perdidos, 0 stories.
-  Amostra ainda insuficiente para escolher tema/gancho vencedor; a única conclusão firme continua: começo mais rápido e vídeo mais curto.
-  Melhor horário (getBestTimeToPostByNetwork): segunda 14/12 — 10h = 5528 (pico), 11h = 5117, 12h = 4994, 18h = 4206;
-  terça 15/12 — 10h = 4942, 18h = 4788 (picos quase empatados).
-  Tendências da semana (Reels fitness/humor BR, áudios em alta): não verificado (busca só trouxe artigos genéricos de 2026;
-  o que eles reforçam — salvamento para tutorial/checklist, legenda com palavra-chave para busca, máx. 5 hashtags — já está no plano).
-Gancho (texto na tela nos primeiros 1,5 s): "PARE DE FAZER PRANCHA ASSIM ❌" — já no quadro 0, com o Zé JÁ em prancha errada (quadril caído) e o Pneuzinho rindo ao lado. Nada de tela só com título.
-Primeira fala: Pneuzinho (0,2 s): "Isso aí não é prancha, é rede de dormir!" 
+# Briefing 2026-12-15
+Data de validade: 2026-12-15   (o Publicador só usa se for a data de hoje)
+Tema: Pneuzinho #4 — "Inchaço ou gordura?" (o Zé acorda com a barriga estufada e acha que engordou; o Pneuzinho se aproveita). Tema novo (não usado nos últimos 14 dias), útil, salvável e compartilhável — segue o plano da semana (relatório 2026-12-13).
+Por quê (dados): Metricool lido em 15/12 ~06:20 (Reels de 01/12 a 15/12, blogId 8820160, America/Sao_Paulo).
+  Obs.: o Metricool devolve o horário dos Reels em UTC (EP003 agendado 10:00 aparece como 13:05). Corrigindo: EP001 saiu 12/12 23:46, EP002 13/12 18:04, EP003 14/12 10:05 (horário de Brasília).
+  EP001 (38 s): 84 visualizações, 75 de alcance, 1 curtida, 0 comentários/salvamentos/compartilhamentos, tempo médio 9,9 s (~26%), taxa de pulo 69,3%. (Subiu de 46 para 84 visualizações desde ontem: ainda distribui.)
+  EP002 (28 s, 500 abdominais): 26 visualizações, 25 de alcance, 0 curtidas/comentários/salvamentos/compartilhamentos, tempo médio 3,7 s (~13%), taxa de pulo 70,8%.
+  EP003 (22 s, prancha, gancho em ação no quadro 0): 1 visualização, 1 de alcance, tempo médio 28,6 s (1 pessoa assistiu mais de uma vez), sem taxa de pulo ainda. Com ~20 h no ar, parece atraso de sincronização (o EP002 também chegou vazio no dia seguinte) — NÃO concluir nada sobre o gancho do EP003 hoje; checar amanhã.
+  Reel "Curso no link da bio menos de 40R$": 0 visualizações.
+  Conta toda: 12/12 — 42 visualizações, 37 de alcance; 13/12 — 6 conteúdos (3 Reels + 3 posts do feed + 0 stories), 57 visualizações, 51 de alcance; 14/12 — 1 Reel; 0 stories no período; seguidores ganhos/perdidos: 0 / 0 (15/12).
+  Leitura: os dois Reels medidos perdem ~70% das pessoas nos 3 primeiros segundos e o alcance é só de quem não segue (a conta tem ~0 seguidores). O gargalo é distribuição + começo. Como quase todo o público é não-seguidor, testar TRIAL_REEL (mostrado primeiro a não seguidores) faz sentido agora.
+  Melhor horário (getBestTimeToPostByNetwork): terça 15/12 — 10h = 4942 (pico), 18h = 4788, 12h = 4656, 11h = 4642; quarta 16/12 — 10h = 6506 (pico), 11h = 6063, 12h = 5774.
+  Tendências da semana (Reels fitness/humor BR, áudios em alta): não verificado (a busca só trouxe listas genéricas/de outros meses, sem dado brasileiro de fitness/humor).
+Gancho (texto na tela nos primeiros 1,5 s): "ISSO É GORDURA OU INCHAÇO? 🤔" — já no quadro 0, com o Zé de lado no espelho, barriga estufada, mão na barriga, cara de pânico, e o Pneuzinho inflando ao lado. Nada de tela só com título (mesmo estilo de gancho do EP003, para não mudar duas coisas).
+Primeira fala: Pneuzinho (0,2 s): "Parabéns, Zé! Engordou dois quilos numa noite!"
 Estrutura cena a cena (com segundos):
-  0–2 s  Gancho: Zé em prancha com quadril caído, X vermelho, texto grande do gancho, fala do Pneuzinho.
-  2–6 s  Erro 1 → certo: "Quadril caído" ❌ → "corpo reto da cabeça ao calcanhar" ✅ (Zé corrige; Pneuzinho "worried").
-  6–10 s Erro 2 → certo: "Bumbum pro alto" ❌ → "barriga contraída, bumbum alinhado" ✅.
-  10–14 s Erro 3 → certo: "Prender a respiração" ❌ → "respira curto e constante" ✅.
-  14–18 s Guia aparece: "Prancha + 7 exercícios, 15 min por dia — guia Abdômen em 10 dias" + "SALVA pra treinar depois" em pill amarelo.
-  18–20 s Loop: Pneuzinho tenta deitar de novo na prancha errada → corta para o quadro 0.
-Duração alvo: 20 s   · Final em loop: sim — o último quadro (Pneuzinho caindo na prancha errada) emenda no quadro 0 (Zé na prancha errada).
-Personagens e conflito: Zé (aprende e corrige, pose plank) × Pneuzinho (debochado no erro, preocupado quando o Zé acerta). O Guia só na cena final.
-CTA no vídeo: pill "SALVA PRA FAZER DEPOIS 📌" (14–18 s) + "link na bio" pequeno.
-Legenda — 1ª linha (palavra-chave buscável): Prancha abdominal: 3 erros que quase todo mundo comete 👇
+  0–2 s  Gancho: Zé no espelho com barriga estufada + texto do gancho + fala do Pneuzinho.
+  2–5 s  Zé: "Mas ontem eu tava normal!" → texto "Gordura não aparece de um dia pro outro" (Guia em letreiro, sem aparecer).
+  5–9 s  Pista 1: "Comeu muito sal / pizza ontem?" 🍕 → ícone de retenção de água. Pneuzinho: "Fui eu que pedi a pizza!" (orgulhoso).
+  9–12 s Pista 2: "Bebeu pouca água?" 💧 → Zé pega garrafa.
+  12–15 s Pista 3: "Dormiu mal / intestino preso?" 😴 → Pneuzinho murcha um pouco ("Ei, para de descobrir!").
+  15–18 s Conclusão em pill: "Inchaço vai e volta. Gordura vai devagar." + "Guia Abdômen em 10 dias: 15 min/dia + alimentação + sono — link na bio" + "MANDA PRA QUEM SE OLHA NO ESPELHO TODO DIA 😅".
+  18–20 s Loop: Zé olha o espelho de novo, Pneuzinho se infla de volta → corta para o quadro 0.
+Duração alvo: 20 s (máx. 23 s)   · Final em loop: sim — o último quadro (Zé de lado no espelho, Pneuzinho inflando) é igual ao quadro 0.
+Personagens e conflito: Zé (assustado → entende) × Pneuzinho (comemora o "ganho", murcha quando o Zé descobre que é inchaço). Guia só como letreiro/cena final.
+CTA no vídeo: pill "MANDA PRA QUEM SE OLHA NO ESPELHO TODO DIA 😅" (15–18 s) + "SALVA 📌" pequeno + "link na bio" pequeno.
+Legenda — 1ª linha (palavra-chave buscável): Barriga inchada ou gordura? Como saber a diferença 👇
 Legenda — corpo/CTA de comentário (palavra-gatilho): 
-  ❌ Quadril caído → ✅ corpo reto da cabeça ao calcanhar
-  ❌ Bumbum pro alto → ✅ barriga contraída
-  ❌ Prender a respiração → ✅ respira curto e constante
-  Prancha bem feita fortalece o core — não "queima a barriga" sozinha; o resultado vem do conjunto (treino + alimentação + sono).
-  O passo a passo de 10 dias, 15 min por dia, está no guia "Abdômen em 10 dias" 👉 link na bio
-  📌 Salva pra treinar depois e comenta "PRANCHA" que eu te mando a variação mais fácil pra começar.
-Hashtags (3–5): #prancha #abdomen #treinoemcasa #core #exerciciosemcasa
-Primeiro comentário (fixar): "Qual desses erros você comete? 1, 2 ou 3? 👇 (eu era o 1 😅) — Pneuzinho"
-Formato: REEL   · Horário: 10:00
-Não fazer: tela de abertura só com título parado (EP001 teve 68% de pulo); vídeo acima de 25 s; prometer "barriga chapada"/"abdômen trincado em 10 dias"; dizer que prancha queima gordura da barriga; números de tempo de prancha milagrosos; repetir o tema do EP002 (500 abdominais/gordura localizada).
-Experimento do dia (1 variável testada por vez): GANCHO — erro mostrado em ação + fala no quadro 0 (vs. EP001: título parado por 6,7 s). Métrica de sucesso: taxa de pulo abaixo de 68,3% e tempo médio assistido acima de 50% da duração (≥10 s de 20 s). Comparar também com o EP002 quando os dados dele chegarem.
-  Obs.: horário (10:00) e duração (20 s) mudam por necessidade — 10h é o pico medido da segunda e 20 s está dentro do padrão 15–30 s do manual; não são a variável do teste.
+  Acordou com a barriga estufada? Calma: gordura não aparece de um dia pro outro.
+  Inchaço costuma vir de:
+  🧂 muito sal / comida pesada no dia anterior
+  💧 pouca água
+  😴 sono ruim ou intestino preso
+  Ele vai e volta. Gordura muda devagar, com o conjunto: treino + alimentação + sono, todo dia.
+  Inchaço que não passa, dói ou vem com outros sintomas? Procure um médico.
+  O plano de 10 dias (15 min por dia + dicas de alimentação e sono) está no guia "Abdômen em 10 dias" 👉 link na bio
+  📌 Salva pra lembrar e manda pra quem se assusta com o espelho 😅 Comenta "INCHAÇO" que eu te mando 3 hábitos pra desinchar.
+Hashtags (3–5): #barrigainchada #abdomen #inchaço #vidasaudavel #treinoemcasa
+Primeiro comentário (fixar): "Quem aí já acordou achando que engordou e era só a pizza de ontem? 🙋 — Pneuzinho"
+Formato: TRIAL_REEL   · Horário: 10:00
+Não fazer: tela de abertura só com título parado (EP001/EP002 ~70% de pulo); vídeo acima de 23 s; prometer "barriga chapada"/"desinchar em X horas"/"abdômen trincado em 10 dias"; chá, detox, diurético ou remédio; dizer que algum exercício queima gordura da barriga; diagnóstico médico (inchaço persistente = procurar médico); repetir prancha (EP003) ou 500 abdominais (EP002).
+Experimento do dia (1 variável testada por vez): FORMATO — TRIAL_REEL (entrega primeiro a não seguidores) vs. REEL normal. Mantidos iguais ao EP003: estilo de gancho (ação + fala no quadro 0), horário 10:00 e duração ~20–22 s. Métrica de sucesso: alcance nas primeiras 48 h acima do melhor REEL (EP001 = 75) e taxa de pulo abaixo de 69%. Se o Metricool não permitir TRIAL_REEL, publicar como REEL e anotar no episódio que o experimento não rodou.
+  Obs.: o tema muda por necessidade (série numerada, um tema por dia); não é a variável do teste.
