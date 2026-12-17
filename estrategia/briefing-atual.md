@@ -1,47 +1,59 @@
-# Briefing 2026-12-16
-Data de validade: 2026-12-16   (o Publicador só usa se for a data de hoje)
-Tema: Pneuzinho #4 — "Inchaço ou gordura?" — REPUBLICAR o EP004 JÁ PRONTO (videos/ep004.mp4, 21,5 s) como REEL normal.
-  ⚠️ O EP004 NÃO foi publicado ontem: no Metricool o post de 15/12 10:00 está com status ERROR —
-  "The instagram account does not meet the trial reel follower requirement to create trial reels."
-  A conta tem 1 seguidor; Trial Reels exigem um mínimo de seguidores. O vídeo está pronto e o tema é bom: hoje NÃO criar episódio novo,
-  só reagendar o EP004 (economiza créditos do ElevenLabs e mantém a série numerada sem buraco).
-Por quê (dados): Metricool lido em 16/12 ~06:20 (Reels de 02/12 a 16/12, blogId 8820160, America/Sao_Paulo).
+# Briefing 2026-12-17
+Data de validade: 2026-12-17   (o Publicador só usa se for a data de hoje)
+Tema: Pneuzinho #5 — "Dormir mal engorda?" (o Zé fica rolando o celular de madrugada e o Pneuzinho faz a festa com lanchinhos).
+  Tema novo (não usado nos últimos 14 dias; segue o plano da semana do relatório 2026-12-13: "Qui 17: Sono e barriga").
+  Episódio NOVO: criar videos/ep005.mp4 e episodios/ep005.md seguindo AGENTE.md.
+Por quê (dados): Metricool lido em 17/12 ~06:20 (Reels de 03/12 a 17/12, blogId 8820160, America/Sao_Paulo).
   EP003 (prancha, 22 s, gancho em ação + fala no quadro 0, REEL 14/12 10:05): 111 visualizações, 103 de alcance, 2 curtidas, 1 comentário,
-    0 salvamentos, 0 compartilhamentos, tempo médio 6,9 s (~31%), taxa de pulo 44,2%. → MELHOR Reel da conta.
-  EP001 (38 s, tela de título): 84 visualizações, 75 de alcance, 1 curtida, tempo médio 9,9 s (~26%), pulo 69,3%.
-  EP002 (28 s, tela de título): 26 visualizações, 25 de alcance, 0 interações, tempo médio 3,5 s (~12%), pulo 70,8%.
-  Reel "Curso no link da bio menos de 40R$": 0 visualizações. EP004: não publicado (erro TRIAL_REEL, ver acima).
+    0 salvamentos, 0 compartilhamentos, tempo médio 7,0 s (~32%), pulo 44,2%. → continua o MELHOR Reel.
+  EP001 (38 s, tela de título, 13/12 02:46): 85 visualizações, 76 de alcance, 1 curtida, tempo médio 9,8 s (~26%), pulo 68,4%.
+  EP002 (28 s, tela de título, 13/12 18:04): 28 visualizações, 26 de alcance, 0 interações, tempo médio 3,3 s (~12%), pulo 73,1%.
+  EP004 (inchaço, 21,5 s, REEL publicado 16/12 10:03 — https://www.instagram.com/reel/DhAqk73PNcf/): Metricool ainda mostra
+    0 visualizações / 0 alcance mas 1 comentário → os dados do 16/12 AINDA NÃO SINCRONIZARAM (a linha de evolução da conta em 16/12 também
+    está vazia). Resultado do experimento de CTA de compartilhamento: ainda sem leitura; reavaliar amanhã.
+  Reel "Curso no link da bio menos de 40R$": 0 visualizações.
   Conta toda (feed + reels + stories): 12/12 — 42 visualizações / 37 alcance; 13/12 — 6 conteúdos (3 Reels + 3 posts do feed), 57 / 51;
-    14/12 — 1 Reel, 121 visualizações / 114 alcance, 3 interações; 15/12 — 0 conteúdo publicado; stories: 0 no período.
-    Seguidores: 1 (14/12); ganhos/perdidos em 16/12: 0 / 0.
-  Leitura: o experimento de gancho do EP003 funcionou — pulo caiu de ~70% para 44,2% e o alcance subiu ~37% sobre o EP001
-    com vídeo 16 s mais curto. Manter SEMPRE gancho em ação + fala no quadro 0, ~20–22 s, REEL às 10:00.
-    Ainda 0 salvamentos e 0 compartilhamentos em todos os Reels: o próximo gargalo é ação (salvar/enviar), não o começo.
-  Melhor horário (getBestTimeToPostByNetwork, instagram): quarta 16/12 — 10h = 6506 (pico), 11h = 6063, 12h = 5774, 18h = 4869;
-    quinta 17/12 — 10h = 6275 (pico), 12h = 5730, 11h = 5713, 18h = 5078.
+    14/12 — 1 Reel, 121 / 114, 3 interações; 15/12 — 0 conteúdo publicado (TRIAL_REEL em ERROR), 5 / 1; 16/12 — 1 Reel, métricas pendentes;
+    stories: 0 no período. Seguidores: 1; ganhos/perdidos 17/12: 0 / 0.
+  Leitura: gancho em ação + fala no quadro 0, ~20–22 s, é o padrão que funciona (pulo 44% vs ~70%). Todos os Reels: 0 salvamentos e
+    0 compartilhamentos. Ainda não testamos horário de verdade: o único Reel às 18h (EP002) tinha tela de título parada, então os 28 views dele
+    não dizem nada sobre o horário.
+  Melhor horário (getBestTimeToPostByNetwork, instagram): quinta 17/12 — 10h = 6275 (pico), 12h = 5730, 11h = 5713, 18h = 5078 (2º pico da tarde);
+    sexta 18/12 — 10h = 6734 (pico), 11h = 5952, 12h = 5909, 18h = 4418.
   Tendências da semana (Reels fitness/humor BR, áudios em alta): não verificado (não pesquisado nesta rodada; não inventar).
-Gancho (texto na tela nos primeiros 1,5 s): "ISSO É GORDURA OU INCHAÇO?" — já está no quadro 0 do videos/ep004.mp4 (Zé no espelho, barriga estufada, Pneuzinho inflando). Não re-renderizar.
-Primeira fala: Pneuzinho (0,2 s): "Parabéns, Zé! Engordou dois quilos numa noite!" (já no vídeo)
-Estrutura cena a cena (com segundos): a do EP004 como está (ver episodios/ep004.md):
-  0–3,9 s gancho + fala do Pneuzinho · 3,9–8,1 s "Mas ontem eu tava normal!" / "Gordura não aparece de um dia pro outro" ·
-  8,1–10,1 s pista 1 sal/pizza · 10,1–12,9 s pista 2 água · 12,9–15,3 s pista 3 sono/intestino ·
-  15,3–18,8 s conclusão + Guia + "MANDA PRA QUEM SE OLHA NO ESPELHO TODO DIA" + "SALVA" + "link na bio" · 18,8–21,5 s loop.
-Duração alvo: 21,5 s (vídeo pronto)   · Final em loop: sim (já no vídeo).
-Personagens e conflito: Zé (assustado → entende) × Pneuzinho (comemora o "ganho", murcha quando o Zé descobre que é inchaço). Guia só no final.
-CTA no vídeo: o que já está no vídeo — pill de compartilhamento "MANDA PRA QUEM SE OLHA NO ESPELHO TODO DIA" + "SALVA" + "link na bio".
-Legenda — 1ª linha (palavra-chave buscável): Barriga inchada ou gordura? Como saber a diferença 👇
-Legenda — corpo/CTA de comentário (palavra-gatilho): usar EXATAMENTE a legenda de episodios/ep004.md (seção "## Legenda"), que termina com
-  "📌 Salva pra lembrar e manda pra quem se assusta com o espelho 😅 Comenta "INCHAÇO" que eu te mando 3 hábitos pra desinchar."
-Hashtags (3–5): #barrigainchada #abdomen #inchaço #vidasaudavel #treinoemcasa
-Primeiro comentário (fixar): "Quem aí já acordou achando que engordou e era só a pizza de ontem? 🙋 — Pneuzinho"
-Formato: REEL (instagramData.type "REEL", showReelOnFeed true — NÃO TRIAL_REEL)   · Horário: 10:00
-  Mídia: https://raw.githubusercontent.com/marcobrcr7-tech/10diasparaoabdomen-videos/main/videos/ep004.mp4
-  Antes de agendar: getScheduledPosts de 15–16/12 e confirmar que o EP004 de 15/12 está mesmo em ERROR (não duplicar se por acaso já tiver saído).
-  Depois de agendar: conferir no getScheduledPosts que o status não é ERROR. No episodios/ep004.md, acrescentar "Republicação: 16/12/2026 10:00, REEL (TRIAL_REEL de 15/12 falhou: conta sem o mínimo de seguidores)". Não criar ep005 hoje.
-Não fazer: TRIAL_REEL (bloqueado pelo Instagram até a conta ter mais seguidores — ignorar por enquanto o "alternar dias com TRIAL_REEL" do AGENTE.md);
-  criar/renderizar episódio novo ou gastar créditos de voz hoje; mudar legenda, horário ou formato além do indicado;
-  prometer "barriga chapada", "desinchar em X horas", abdômen trincado em 10 dias, chá/detox/diurético; tela de título parada.
-Experimento do dia (1 variável testada por vez): CTA — compartilhamento ("MANDA PRA QUEM SE OLHA NO ESPELHO TODO DIA") como CTA principal,
-  vs. EP003 cujo CTA principal era salvar ("SALVA PRA FAZER DEPOIS"). Mantidos iguais ao EP003: REEL, 10:00, gancho em ação + fala no quadro 0, ~22 s.
-  Métrica de sucesso (48 h): ≥ 1 compartilhamento ou salvamento (todos os Reels até agora: 0) e pulo ≤ 50% (EP003 = 44,2%), alcance ≥ 103.
-  Obs.: o tema é diferente do EP003 (série numerada exige); não é a variável do teste.
+Gancho (texto na tela nos primeiros 1,5 s): "DORMIR MAL ENGORDA?" — no quadro 0, com o Zé na cama no escuro, rosto iluminado pelo celular,
+  olheiras, relógio "02:17" na parede, e o Pneuzinho ao lado comendo biscoito. Nada de tela só com título (mesmo estilo do EP003/EP004).
+Primeira fala: Pneuzinho (0,2 s): "Só mais um vídeo, Zé... e mais um biscoitinho!"
+Estrutura cena a cena (com segundos):
+  0–3 s gancho + fala do Pneuzinho (cena da cama, 02:17) ·
+  3–6 s Zé (bocejando, de manhã): "Durmo 5 horas e acordo com uma fome de leão!" ·
+  6–9 s narrador/letreiro "Sono curto bagunça a fome" + Zé atacando pão doce; Pneuzinho: "Eu adoro quando você dorme mal!" ·
+  9–12 s pista 1: "Mais vontade de doce e besteira" (ícone de doce) ·
+  12–15 s pista 2: "Menos energia pra treinar" (Zé largando o tapete de treino) ·
+  15–18 s virada: Guia "Celular longe 30 min antes + 7 a 9 h de sono + 15 min de treino/dia"; Pneuzinho começa a murchar: "Ei, desliga isso não!" ·
+  18–21 s CTA "MANDA PRA QUEM DORME COM O CELULAR NA CARA" + "SALVA" + "link na bio" ·
+  21–22 s loop: Pneuzinho acende o celular do Zé de novo ("Só mais um vídeo...") e volta o quadro 0.
+Duração alvo: 20–22 s (máx. 23 s)   · Final em loop: sim — termina com o Pneuzinho reacendendo o celular, igual ao quadro 0.
+Personagens e conflito: Zé (cansado → entende) × Pneuzinho (sabota o sono com celular e lanchinho, murcha quando o Zé desliga o celular). Guia só na virada.
+CTA no vídeo: IGUAL ao EP004 (para não mudar duas variáveis): pill de compartilhamento "MANDA PRA QUEM DORME COM O CELULAR NA CARA" + "SALVA" + "link na bio".
+Legenda — 1ª linha (palavra-chave buscável): Dormir mal engorda? O que o sono tem a ver com a barriga 👇
+Legenda — corpo/CTA de comentário (palavra-gatilho):
+  Dormir pouco não "cria" gordura sozinho, mas bagunça o que faz diferença:
+  😴 sono curto costuma aumentar a fome e a vontade de doce no dia seguinte
+  🍪 mais beliscos à noite (o Pneuzinho agradece)
+  🔋 menos energia e disposição pra treinar
+  O que ajuda: celular longe uns 30 min antes de deitar, horário parecido todo dia e 7 a 9 h de sono.
+  Barriga muda devagar, com o conjunto: treino + alimentação + sono, todo dia.
+  O plano de 10 dias (15 min por dia + dicas de alimentação e sono) está no guia "Abdômen em 10 dias" 👉 link na bio
+  📌 Salva pra lembrar hoje à noite e manda pra quem dorme com o celular na cara 😅 Comenta "SONO" que eu te mando minha rotina de 30 min antes de dormir.
+Hashtags (3–5): #sono #abdomen #emagrecimentosaudavel #vidasaudavel #treinoemcasa
+Primeiro comentário (fixar): "Confessa: que horas você largou o celular ontem? 📱🌙 — Pneuzinho"
+Formato: REEL (instagramData.type "REEL", showReelOnFeed true — NÃO TRIAL_REEL)   · Horário: 18:00
+  Antes de agendar: getScheduledPosts de 17/12 para não duplicar. Depois: conferir que o status não é ERROR.
+Não fazer: TRIAL_REEL (conta ainda sem o mínimo de seguidores — deu ERROR em 15/12); tela de título parada; passar de 23 s;
+  dizer que dormir bem "queima gordura da barriga", "seca a barriga" ou prometer resultado em X dias; citar remédio, chá, melatonina ou suplemento;
+  números inventados ("quem dorme mal engorda X kg"); mudar CTA, duração, formato ou estilo de gancho em relação ao EP004.
+Experimento do dia (1 variável testada por vez): HORÁRIO — 18:00 (2º pico de quinta, valor 5078) vs. 10:00 (EP003/EP004).
+  Mantidos iguais ao EP004: REEL, gancho em ação + fala no quadro 0, ~21 s, CTA compartilhamento + SALVA, loop. O tema muda (série numerada exige; não é a variável).
+  Métrica de sucesso (48 h): alcance ≥ 103 (EP003) e pulo ≤ 50%. Se o alcance ficar < 75% do EP004 (quando os dados dele chegarem), voltar a 10:00.
+  Motivo: o tema "sono" combina com fim de tarde/noite, e o único Reel às 18h até agora (EP002) tinha tela de título — não serve de comparação.
