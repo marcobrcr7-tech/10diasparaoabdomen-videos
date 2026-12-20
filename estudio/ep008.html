@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+html,body{margin:0;padding:0;background:#000;overflow:hidden}
+svg{display:block}
+text{font-family:'Inter',sans-serif;font-weight:800}
+</style></head>
+<body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"></svg>
+<script>
+const W=1080,H=1920,D=Math.PI/180;
+const OUT='#17171c', SKIN='#F3C29B', SKIN2='#D9A47D', SHIRT='#262838', SHORTS='#141416', HAIR='#2B1B12', YEL='#FFC928';
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const lerp=(a,b,k)=>a+(b-a)*k;
+const eOut=k=>1-Math.pow(1-clamp(k),3);
+const eInOut=k=>{k=clamp(k);return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2};
+const eBack=k=>{k=clamp(k);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(k-1,3)+c1*Math.pow(k-1,2)};
+const prog=(t,a,b)=>clamp((t-a)/(b-a));
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const P=(a,l,x=0,y=0)=>[x+l*Math.cos(a*D),y+l*Math.sin(a*D)];
+
+function stroke(pts,color,w,outline=true){
+  const d='M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L');
+  let s='';
+  if(outline) s+=`<path d="${d}" stroke="${OUT}" stroke-width="${w+9}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return s+`<path d="${d}" stroke="${color}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+}
+
+// ---------- Zé (rigged 2D character) ----------
+function head(t,face,talk,mood){
+  const blink=(t%3.1)>2.98?0.1:1;
+  const open=talk?(0.25+0.75*Math.abs(Math.sin(t*17))):0;
+  let mouth;
+  if(open>0) mouth=`<ellipse cx="30" cy="24" rx="11" ry="${(3+11*open).toFixed(1)}" fill="#6B1F1F" stroke="${OUT}" stroke-width="4"/>`;
+  else if(mood==='effort') mouth=`<path d="M18 26 L42 26" stroke="${OUT}" stroke-width="5" stroke-linecap="round"/><path d="M20 24 L40 24" stroke="#fff" stroke-width="4"/>`;
+  else mouth=`<path d="M16 20 Q30 36 44 18" stroke="${OUT}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  let brow= mood==='effort'?`<path d="M8 -30 L36 -22" stroke="${OUT}" stroke-width="6" stroke-linecap="round"/>`:`<path d="M10 -30 Q24 -38 38 -30" stroke="${OUT}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  if(mood==='panic'){ brow=`<path d="M8 -40 Q22 -52 38 -42" stroke="${OUT}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+    if(!(open>0)) mouth=`<ellipse cx="30" cy="26" rx="9" ry="12" fill="#6B1F1F" stroke="${OUT}" stroke-width="4"/>`; }
+  if(mood==='hold') mouth=`<ellipse cx="-2" cy="20" rx="20" ry="13" fill="#FF6F7D" stroke="${OUT}" stroke-width="4"/><path d="M22 24 L40 24" stroke="${OUT}" stroke-width="6" stroke-linecap="round"/><ellipse cx="44" cy="20" rx="14" ry="12" fill="#FF6F7D" stroke="${OUT}" stroke-width="4"/>`;
+  if(mood==='tired'){ brow=`<path d="M8 -28 Q24 -24 38 -30" stroke="${OUT}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+    if(!(open>0)) mouth=`<path d="M18 24 Q30 20 42 24" stroke="${OUT}" stroke-width="5" fill="none" stroke-linecap="round"/>`; }
+  const bags= mood==='tired'?`<path d="M12 4 Q24 14 36 4" stroke="#7B5A8E" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M14 10 Q24 18 34 10" stroke="#9C7BB0" stroke-width="3" fill="none" stroke-linecap="round"/>`:'';
+  const sweat= mood==='effort'?`<path d="M-30 -48 q-8 14 0 18 q8 -4 0 -18z" fill="#7FD3FF" stroke="${OUT}" stroke-width="3" transform="translate(0 ${(t*60)%30})"/>`:'';
+  return `<g transform="scale(${face} 1)">
+   <circle cx="0" cy="0" r="54" fill="${SKIN}" stroke="${OUT}" stroke-width="7"/>
+   <path d="M-56 4 C-64 -50 -20 -76 18 -66 C40 -60 56 -46 52 -24 C30 -34 6 -36 -10 -30 C-20 -18 -28 -4 -34 6 Z" fill="${HAIR}" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/>
+   <circle cx="-16" cy="8" r="12" fill="${SKIN2}" stroke="${OUT}" stroke-width="5"/>
+   <ellipse cx="24" cy="-10" rx="6.5" ry="${(9*blink*(mood==='tired'?.55:1)).toFixed(1)}" fill="${OUT}"/>
+   ${brow}
+   <path d="M44 -2 Q56 8 46 12" stroke="${OUT}" stroke-width="5" fill="none" stroke-linecap="round"/>
+   ${mouth}${sweat}${bags}
+  </g>`;
+}
+function ze(x,y,s,pose,t,talk=false,mood='happy'){
+  const T=150,UA=78,FA=72,TH=92,SH=92;
+  const sh=P(pose.torso,T), hd=P(pose.torso,T+62);
+  const leg=(a,col,skin)=>{const k=P(a[0],TH),f=P(a[1],SH,k[0],k[1]);
+    const ang=a[1]-90*pose.face, toe=P(ang,24,f[0],f[1]);
+    return stroke([k,f],skin,30)+stroke([[0,0],k],col,46)+stroke([f,toe],'#ffffff',24);};
+  const arm=(a,skin)=>{const e=P(a[0],UA,sh[0],sh[1]),h=P(a[1],FA,e[0],e[1]),sl=P(a[0],UA*.45,sh[0],sh[1]);
+    return stroke([sh,e,h],skin,26)+stroke([sh,sl],SHIRT,40)+`<circle cx="${h[0]}" cy="${h[1]}" r="15" fill="${skin}" stroke="${OUT}" stroke-width="6"/>`;};
+  return `<g transform="translate(${x} ${y}) scale(${s})">
+   ${arm(pose.arms[0],SKIN2)}${leg(pose.legs[0],SHORTS,SKIN2)}
+   ${stroke([[0,0],sh],SHIRT,84)}
+   ${pose.belly?`<ellipse cx="${22+18*pose.belly}" cy="-62" rx="${34+30*pose.belly}" ry="${50+16*pose.belly}" fill="${SHIRT}" stroke="${OUT}" stroke-width="7"/><path d="M${10+18*pose.belly} -30 q${20+14*pose.belly} 8 ${36+30*pose.belly} -6" stroke="#3a3d52" stroke-width="6" fill="none" stroke-linecap="round"/>`:''}
+   <circle cx="0" cy="0" r="30" fill="${SHORTS}"/>
+   ${leg(pose.legs[1],SHORTS,SKIN)}
+   ${stroke([P(pose.torso,T-10),P(pose.torso,T+20)],SKIN,30,false)}
+   <g transform="translate(${hd[0]} ${hd[1]}) rotate(${pose.torso+90+(pose.tilt||0)})">${head(t,pose.face,talk,mood)}</g>
+   ${arm(pose.arms[1],SKIN)}
+  </g>`;
+}
+const POSE={
+ stand:(t)=>({torso:-90+2*Math.sin(t*2),face:1,arms:[[100,85],[78+6*Math.sin(t*3),70]],legs:[[96,90],[84,90]],tilt:4*Math.sin(t*2.3)}),
+ point:(t)=>({torso:-90,face:1,arms:[[100,85],[-20,-30+5*Math.sin(t*6)]],legs:[[96,90],[84,90]]}),
+ flex:(t)=>{const k=Math.sin(t*6)*6;return {torso:-90,face:1,arms:[[-175-k,-100],[-5+k,-80]],legs:[[100,90],[80,90]]}},
+ wave:(t)=>({torso:-90+3*Math.sin(t*3),face:1,arms:[[100,85],[-40,-95+28*Math.sin(t*9)]],legs:[[96,90],[84,90]]}),
+ plank:(t)=>({torso:180+0.8*Math.sin(t*40),face:-1,arms:[[92,180],[88,180]],legs:[[17,18],[19,20]]}),
+ crunch:(t)=>{const k=(1-Math.cos(t*5))/2,tor=180+32*k;return {torso:tor,face:1,arms:[[tor-175,tor-175],[tor-170,tor-170]],legs:[[-55,55],[-52,58]]}},
+ bike:(t)=>{const k=(Math.sin(t*5.5)+1)/2,tor=203;
+   const A=[lerp(-62,-14,k),lerp(32,-8,k)],B=[lerp(-14,-62,k),lerp(-8,32,k)];
+   return {torso:tor+6*Math.sin(t*5.5),face:1,arms:[[tor-40,tor+170],[tor-30,tor+175]],legs:[A,B]}},
+ climber:(t)=>{const k=(Math.sin(t*11)+1)/2;
+   const ext=[36,36],inn=[160,72];
+   const A=[lerp(ext[0],inn[0],k),lerp(ext[1],inn[1],k)],B=[lerp(inn[0],ext[0],k),lerp(inn[1],ext[1],k)];
+   return {torso:195,face:-1,arms:[[95,90],[92,90]],legs:[A,B]}},
+};
+
+// ---------- Pneuzinho (the belly fat villain) ----------
+function pneu(x,y,s,t,mood='smug',talk=false,look=0){
+  const w=1+0.06*Math.sin(t*7),h=1-0.06*Math.sin(t*7);
+  const open=talk?(0.3+0.7*Math.abs(Math.sin(t*16))):0;
+  let brows,mouth,extra='';
+  if(mood==='smug'){
+    brows=`<path d="M-44 -46 L-12 -38" stroke="${OUT}" stroke-width="7" stroke-linecap="round"/><path d="M44 -50 L12 -40" stroke="${OUT}" stroke-width="7" stroke-linecap="round"/>`;
+    mouth= open?`<path d="M-24 18 Q0 ${18+40*open} 24 18 Z" fill="#7A1E2B" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/>`
+               :`<path d="M-24 18 Q4 38 26 12" stroke="${OUT}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  } else {
+    brows=`<path d="M-44 -38 L-14 -50" stroke="${OUT}" stroke-width="7" stroke-linecap="round"/><path d="M44 -38 L14 -50" stroke="${OUT}" stroke-width="7" stroke-linecap="round"/>`;
+    mouth= open?`<ellipse cx="0" cy="26" rx="14" ry="${6+12*open}" fill="#7A1E2B" stroke="${OUT}" stroke-width="5"/>`
+               :`<path d="M-22 28 q7 -8 14 0 q7 8 14 0 q7 -8 14 0" stroke="${OUT}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+    for(let i=0;i<2;i++){const ph=(t*1.4+i*.5)%1;
+      extra+=`<path d="M${i?62:-66} ${-60+ph*70} q-9 15 0 20 q9 -5 0 -20z" fill="#7FD3FF" stroke="${OUT}" stroke-width="4" opacity="${1-ph}"/>`;}
+  }
+  const px=look*6;
+  const arm=Math.sin(t*8)*12;
+  return `<g transform="translate(${x} ${y}) scale(${s*w} ${s*h})">
+   <path d="M-78 10 q-30 ${-10+arm} -40 ${-30+arm}" stroke="${OUT}" stroke-width="16" fill="none" stroke-linecap="round"/>
+   <path d="M-78 10 q-30 ${-10+arm} -40 ${-30+arm}" stroke="#FF9A6C" stroke-width="8" fill="none" stroke-linecap="round"/>
+   <path d="M78 10 q30 ${-10-arm} 40 ${-30-arm}" stroke="${OUT}" stroke-width="16" fill="none" stroke-linecap="round"/>
+   <path d="M78 10 q30 ${-10-arm} 40 ${-30-arm}" stroke="#FF9A6C" stroke-width="8" fill="none" stroke-linecap="round"/>
+   <ellipse cx="-30" cy="72" rx="20" ry="10" fill="#E86A3E" stroke="${OUT}" stroke-width="6"/>
+   <ellipse cx="30" cy="72" rx="20" ry="10" fill="#E86A3E" stroke="${OUT}" stroke-width="6"/>
+   <path d="M-88 6 C-92 -60 -40 -82 0 -80 C46 -82 92 -60 88 6 C92 52 50 70 0 68 C-50 70 -92 52 -88 6Z" fill="#FF9A6C" stroke="${OUT}" stroke-width="8"/>
+   <path d="M-70 46 Q0 62 70 46" stroke="#E0744B" stroke-width="7" fill="none" stroke-linecap="round"/>
+   <ellipse cx="-50" cy="-58" rx="14" ry="8" fill="#FFD1B8" opacity=".8"/>
+   <circle cx="-26" cy="-18" r="19" fill="#fff" stroke="${OUT}" stroke-width="6"/><circle cx="${-26+px}" cy="-16" r="8" fill="${OUT}"/>
+   <circle cx="26" cy="-18" r="19" fill="#fff" stroke="${OUT}" stroke-width="6"/><circle cx="${26+px}" cy="-16" r="8" fill="${OUT}"/>
+   <ellipse cx="-52" cy="10" rx="11" ry="6" fill="#FF6F7D" opacity=".7"/><ellipse cx="52" cy="10" rx="11" ry="6" fill="#FF6F7D" opacity=".7"/>
+   ${brows}${mouth}${extra}
+  </g>`;
+}
+
+// ---------- O Guia (the course as a character) ----------
+function guia(x,y,s,t,talk=false){
+  const cw=330,ch=467;
+  const open=talk?(0.3+0.7*Math.abs(Math.sin(t*15))):0;
+  const sway=Math.sin(t*4)*3;
+  const lg=Math.sin(t*8)*6;
+  return `<g transform="translate(${x} ${y}) scale(${s}) rotate(${sway})">
+    <path d="M-60 ${ch/2-10} l-8 90 l-30 0" stroke="${OUT}" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60 ${ch/2-10} l8 90 l30 0" stroke="${OUT}" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M${-cw/2} 20 q-50 ${-30+lg} -70 ${-80+lg}" stroke="${OUT}" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <path d="M${cw/2} 20 q50 ${-30-lg} 70 ${-80-lg}" stroke="${OUT}" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <circle cx="${-cw/2-70}" cy="${-60+lg}" r="16" fill="#fff" stroke="${OUT}" stroke-width="7"/>
+    <circle cx="${cw/2+70}" cy="${-60-lg}" r="16" fill="#fff" stroke="${OUT}" stroke-width="7"/>
+    <rect x="${-cw/2+14}" y="${-ch/2+14}" width="${cw}" height="${ch}" rx="22" fill="${OUT}"/>
+    <clipPath id="cc"><rect x="${-cw/2}" y="${-ch/2}" width="${cw}" height="${ch}" rx="22"/></clipPath>
+    <image href="capa.jpg" x="${-cw/2}" y="${-ch/2}" width="${cw}" height="${ch}" clip-path="url(#cc)" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="${-cw/2}" y="${-ch/2}" width="${cw}" height="${ch}" rx="22" fill="none" stroke="${OUT}" stroke-width="8"/>
+    <g transform="translate(70 -20)">
+      <circle cx="-30" cy="0" r="22" fill="#fff" stroke="${OUT}" stroke-width="6"/><circle cx="-26" cy="3" r="10" fill="${OUT}"/>
+      <circle cx="30" cy="0" r="22" fill="#fff" stroke="${OUT}" stroke-width="6"/><circle cx="34" cy="3" r="10" fill="${OUT}"/>
+      ${open?`<ellipse cx="2" cy="44" rx="16" ry="${5+12*open}" fill="#7A1E2B" stroke="${OUT}" stroke-width="5"/>`
+            :`<path d="M-16 38 Q2 56 20 38" stroke="${OUT}" stroke-width="6" fill="none" stroke-linecap="round"/>`}
+    </g>
+  </g>`;
+}
+
+// ---------- UI helpers ----------
+function bubble(t,t0,t1,x,y,w,lines,tail,fs=46,fill='#fff',col=OUT){
+  if(t<t0||t>t1) return '';
+  const k=eBack(prog(t,t0,t0+.28)), ko=1-eOut(prog(t,t1-.18,t1));
+  const sc=k*(t>t1-.18?ko:1);
+  const lh=fs*1.22,pad=30,h=lines.length*lh+pad*2-fs*.22;
+  const total=lines.join('').length; let shown=Math.floor((t-t0)*48);
+  let txt='',acc=0;
+  lines.forEach((ln,i)=>{const n=clamp(shown-acc,0,ln.length);acc+=ln.length;
+    txt+=`<text x="${x+w/2}" y="${y+pad+fs*.82+i*lh}" font-size="${fs}" text-anchor="middle" fill="${col}">${esc(ln.slice(0,n))}</text>`;});
+  const [tx,ty]=tail, bx=clamp(tx,x+60,x+w-60), by=ty<y?y:y+h;
+  const tp=`M${bx-26} ${by} L${tx} ${ty} L${bx+26} ${by}`;
+  return `<g transform="translate(${tx} ${ty}) scale(${sc}) translate(${-tx} ${-ty})">
+   <path d="${tp}" fill="${fill}" stroke="${OUT}" stroke-width="8" stroke-linejoin="round"/>
+   <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="34" fill="${fill}" stroke="${OUT}" stroke-width="8"/>
+   <path d="M${bx-22} ${by} L${bx+22} ${by}" stroke="${fill}" stroke-width="10"/>
+   ${txt}</g>`;
+}
+function title(lines,x,y,fs,k,fill='#fff',anchor='middle',strokeCol=OUT){
+  const sc=eBack(k);
+  let s=`<g transform="translate(${x} ${y}) scale(${sc}) translate(${-x} ${-y})">`;
+  lines.forEach((ln,i)=>{
+    const f=Array.isArray(ln)?ln[1]:fill, txt=Array.isArray(ln)?ln[0]:ln;
+    s+=`<text x="${x}" y="${y+i*fs*1.1}" font-size="${fs}" text-anchor="${anchor}" fill="${f}" stroke="${strokeCol}" stroke-width="${fs*.22}" paint-order="stroke" stroke-linejoin="round" letter-spacing="-1">${esc(txt)}</text>`;});
+  return s+'</g>';
+}
+function pill(x,y,txt,k,bg=YEL,fs=40){
+  const w=txt.length*fs*.6+60,h=fs+36,sc=eBack(k);
+  return `<g transform="translate(${x} ${y}) scale(${sc})"><rect x="${-w/2+6}" y="${-h/2+8}" width="${w}" height="${h}" rx="${h/2}" fill="${OUT}"/>
+   <rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="${h/2}" fill="${bg}" stroke="${OUT}" stroke-width="6"/>
+   <text x="0" y="${fs*.36}" font-size="${fs}" text-anchor="middle" fill="${OUT}">${esc(txt)}</text></g>`;
+}
+function bg(c1,c2,t,deco=true){
+  let s=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" fill="url(#g)"/>`;
+  if(deco){ // rotating burst rays (viral cartoon look)
+    s+=`<g transform="translate(540 1050) rotate(${t*8})" opacity=".10">`;
+    for(let i=0;i<16;i++) s+=`<path d="M0 0 L${Math.cos(i*22.5*D)*1500} ${Math.sin(i*22.5*D)*1500} L${Math.cos((i*22.5+9)*D)*1500} ${Math.sin((i*22.5+9)*D)*1500}Z" fill="#fff"/>`;
+    s+='</g>';
+  }
+  return s;
+}
+function floor(y,c='#3A3550'){return `<rect x="0" y="${y}" width="${W}" height="${H-y}" fill="${c}"/><rect x="0" y="${y}" width="${W}" height="10" fill="${OUT}" opacity=".35"/>`}
+function mat(y){return `<rect x="110" y="${y-14}" width="860" height="34" rx="17" fill="#2F7DE1" stroke="${OUT}" stroke-width="7"/>`}
+function shadow(x,y,w){return `<ellipse cx="${x}" cy="${y}" rx="${w}" ry="${w*.16}" fill="#000" opacity=".18"/>`}
+function wipe(t,at){ // circle transition
+  const k=prog(t,at-.22,at+.22); if(k<=0||k>=1) return '';
+  const r=k<.5?eInOut(k*2)*1250:(1-eInOut((k-.5)*2))*1250;
+  return `<circle cx="540" cy="960" r="${r}" fill="${YEL}" stroke="${OUT}" stroke-width="20"/>`;
+}
+function safeText(){return ''}
+
+// ---------- Scenes (EP008 — Pneuzinho #8: almoço de domingo, repete ou não repete?) ----------
+// Vozes ElevenLabs (Pedro): p1 .2 | z1 2.6 | p2 8.2 | p3 13.95 (corte de p1)
+const CUTS=[2.5,5.0,8.0,10.5,13.0];
+const DUR=15.0;
+const ZX=300, ZS=1.5, ZY=1460; // Zé "sentado" atrás da mesa
+const TABLE=1340;
+POSE.sit=(t)=>({torso:-90+2*Math.sin(t*2),face:1,arms:[[100,85],[80,80]],legs:[[96,90],[84,90]],tilt:3*Math.sin(t*2.3)});
+POSE.eat=(t)=>{const k=(Math.sin(t*2.6)+1)/2;return {torso:-90+2*Math.sin(t*2),face:1,arms:[[100,85],[lerp(70,10,k),lerp(-60,-150,k)]],legs:[[96,90],[84,90]],tilt:4}};
+POSE.full=(t)=>({torso:-88,face:1,arms:[[100,85],[30+4*Math.sin(t*3),-40]],legs:[[96,90],[84,90]],tilt:-6});
+function room(t,c1='#FFD9C2',c2='#FFF1E6'){
+  let s=bg(c1,c2,t,false);
+  // papel de parede com bolinhas + quadro
+  for(let y=760;y<TABLE;y+=90)for(let x=(y/90%2)*45;x<W;x+=90) s+=`<circle cx="${x}" cy="${y}" r="9" fill="#F2B99A" opacity=".55"/>`;
+  s+=`<rect x="660" y="800" width="300" height="200" rx="10" fill="#9BD3A8" stroke="${OUT}" stroke-width="9"/><path d="M680 980 L770 880 L830 940 L870 900 L940 980 Z" fill="#5FA870" stroke="${OUT}" stroke-width="5" stroke-linejoin="round"/><circle cx="890" cy="850" r="24" fill="${YEL}" stroke="${OUT}" stroke-width="5"/>`;
+  return s;
+}
+function table(){ // toalha xadrez
+  let s=`<rect x="0" y="${TABLE}" width="${W}" height="${H-TABLE}" fill="#fff"/>`;
+  for(let x=0;x<W;x+=90) s+=`<rect x="${x}" y="${TABLE}" width="45" height="${H-TABLE}" fill="#E8423F" opacity=".55"/>`;
+  for(let y=TABLE;y<H;y+=90) s+=`<rect x="0" y="${y}" width="${W}" height="45" fill="#E8423F" opacity=".4"/>`;
+  return s+`<rect x="0" y="${TABLE}" width="${W}" height="14" fill="${OUT}" opacity=".3"/>`;
+}
+function plateTop(x,y,s=1,food=0){ // prato visto de lado (elipse) — food: 0 vazio, 1 montado certo
+  let o=`<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="6" cy="10" rx="170" ry="50" fill="#000" opacity=".18"/>
+   <ellipse cx="0" cy="0" rx="170" ry="50" fill="#fff" stroke="${OUT}" stroke-width="7"/><ellipse cx="0" cy="0" rx="120" ry="32" fill="#F2F2F6"/>`;
+  if(food>0){ o+=`<g opacity="${clamp(food)}"><ellipse cx="-50" cy="-8" rx="62" ry="22" fill="#5FBF57" stroke="${OUT}" stroke-width="5"/>
+    <circle cx="-70" cy="-16" r="10" fill="#E8423F"/><circle cx="-34" cy="-12" r="9" fill="#FF9A3C"/>
+    <path d="M30 -20 q30 -24 60 0 q-10 20 -60 10z" fill="#B8662E" stroke="${OUT}" stroke-width="5"/>
+    <ellipse cx="50" cy="8" rx="40" ry="14" fill="#FFE07A" stroke="${OUT}" stroke-width="5"/></g>`; }
+  return o+'</g>';
+}
+function travessa(x,y,s=1,full=1){
+  let o=`<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="8" cy="14" rx="230" ry="66" fill="#000" opacity=".18"/>`;
+  // macarrão em monte
+  o+=`<path d="M-190 0 Q-150 -${150*full} -10 -${170*full} Q120 -${160*full} 190 0 Z" fill="#FFD25A" stroke="${OUT}" stroke-width="7" stroke-linejoin="round"/>`;
+  for(let i=0;i<7;i++) o+=`<path d="M${-150+i*45} ${-30-20*(i%3)} q20 -30 40 0 q20 30 40 0" stroke="#E9A93A" stroke-width="6" fill="none" stroke-linecap="round" transform="scale(1 ${full})"/>`;
+  // frango assado
+  o+=`<g transform="translate(70 -${110*full})"><ellipse cx="0" cy="0" rx="78" ry="52" fill="#C9783A" stroke="${OUT}" stroke-width="7"/>
+    <path d="M60 -16 L104 -40" stroke="${OUT}" stroke-width="20" stroke-linecap="round"/><path d="M60 -16 L104 -40" stroke="#F4E3C8" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="-22" cy="-16" rx="22" ry="10" fill="#E39A5A" opacity=".8"/></g>`;
+  o+=`<ellipse cx="0" cy="0" rx="230" ry="66" fill="none" stroke="${OUT}" stroke-width="0"/>
+   <path d="M-230 0 Q-230 66 0 66 Q230 66 230 0 Z" fill="#D9EEF7" stroke="${OUT}" stroke-width="8" stroke-linejoin="round"/>`;
+  // farofa na tigelinha
+  o+=`<g transform="translate(150 70) scale(.8)"><path d="M-60 -10 Q0 -50 60 -10 Z" fill="#E7C27A" stroke="${OUT}" stroke-width="5"/>
+    <path d="M-66 -10 Q-60 50 0 50 Q60 50 66 -10 Z" fill="#7FB5E1" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/></g>`;
+  return o+'</g>';
+}
+function napkin(x,y,s){ return `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-46 36 L46 36 L0 104 Z" fill="#fff" stroke="${OUT}" stroke-width="6" stroke-linejoin="round"/><path d="M-30 50 L30 50" stroke="#E8423F" stroke-width="5"/></g>`;}
+function fork(x,y,s,rot=-10){ return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})"><path d="M0 40 L0 -40" stroke="${OUT}" stroke-width="14" stroke-linecap="round"/><path d="M0 40 L0 -40" stroke="#C9CDD2" stroke-width="7" stroke-linecap="round"/>
+   <path d="M-14 -40 L-14 -78 M0 -40 L0 -82 M14 -40 L14 -78 M-14 -40 L14 -40" stroke="${OUT}" stroke-width="7" stroke-linecap="round"/></g>`;}
+function pneuMesa(t,x,y,ps,mood,talk,look=-1,drum=false){ // Pneuzinho sentado na borda do prato, guardanapo e garfo
+  const bob=drum?Math.abs(Math.sin(t*14))*10:0;
+  let s=pneu(x,y-bob,ps,t,mood,talk,look)+napkin(x,y-bob,ps);
+  s+=fork(x+118*ps,y-bob-30*ps+Math.sin(t*8)*10*ps,ps*.9,drum?Math.sin(t*14)*25:-10);
+  if(drum) s+=`<text x="${x-60}" y="${y-130*ps}" font-size="38" fill="${OUT}" opacity="${.5+.5*Math.abs(Math.sin(t*7))}">tec tec tec</text>`;
+  return s;
+}
+const MOM=['Só mais um','pouquinho, filho!'];
+function hook(t,k){ return pill(540,150,'PNEUZINHO #8',k,'#fff',40)+title(['POV: DOMINGO',['NA CASA DA MÃE',YEL]],540,300,100,k); }
+function draw(t){
+  let s='';
+  if(t<CUTS[0]){ // S0 gancho POV: Zé à mesa, travessa enorme, balão da mãe de fora da tela, Pneuzinho no prato
+    s+=room(t)+ze(ZX,ZY,ZS,POSE.sit(t),t,false,'happy')+table();
+    s+=travessa(790,1440,1)+plateTop(330,1480,1,0);
+    s+=pneuMesa(t,520,1400,.75,'smug',t>.2&&t<2.2,-1);
+    s+=hook(t,1);
+    s+=bubble(t,-1,2.48,30,500,560,MOM,[-60,760],50,'#FFE3EC');
+    s+=bubble(t,.2,2.48,420,760,620,['Repete, Zé!','É domingo!'],[560,1300],60);
+  } else if(t<CUTS[1]){ // S1 Zé monta o prato certo (prato dividido)
+    const u=t-CUTS[0];
+    s+=bg('#C9F2D2','#F0FFF3',t,true);
+    s+=pill(540,150,'PNEUZINHO #8',1,'#fff',40);
+    s+=bubble(t,2.6,4.5,330,1590,700,['Primeiro, o prato certo.'],[260,1660],52);
+    // prato dividido
+    const pk=eBack(prog(u,.1,.45)), cx=540, cy=880, R=240;
+    s+=`<g transform="translate(${cx} ${cy}) scale(${pk})"><circle cx="10" cy="14" r="${R+40}" fill="#000" opacity=".15"/>
+      <circle cx="0" cy="0" r="${R+40}" fill="#fff" stroke="${OUT}" stroke-width="9"/>`;
+    const a1=prog(u,.5,.8), a2=prog(u,1.0,1.3), a3=prog(u,1.5,1.8);
+    s+=`<path d="M0 ${-R} A${R} ${R} 0 0 0 0 ${R} Z" fill="#5FBF57" stroke="${OUT}" stroke-width="7" opacity="${a1}"/>`;
+    for(let i=0;i<6;i++) s+=`<circle cx="${-60-60*(i%2)-40*(i%3)}" cy="${-150+i*60}" r="${i%2?18:24}" fill="${['#E8423F','#FF9A3C','#9BE07A'][i%3]}" stroke="${OUT}" stroke-width="4" opacity="${a1}"/>`;
+    s+=`<path d="M0 0 L0 ${-R} A${R} ${R} 0 0 1 ${R} 0 Z" fill="#C9783A" stroke="${OUT}" stroke-width="7" opacity="${a2}"/>`;
+    s+=`<path d="M0 0 L${R} 0 A${R} ${R} 0 0 1 0 ${R} Z" fill="#FFE07A" stroke="${OUT}" stroke-width="7" opacity="${a3}"/>`;
+    s+=`<text x="${-R/2}" y="20" font-size="64" text-anchor="middle" fill="#fff" stroke="${OUT}" stroke-width="12" paint-order="stroke" opacity="${a1}">½</text>`;
+    s+=`<text x="${R*.45}" y="${-R*.35}" font-size="56" text-anchor="middle" fill="#fff" stroke="${OUT}" stroke-width="12" paint-order="stroke" opacity="${a2}">¼</text>`;
+    s+=`<text x="${R*.45}" y="${R*.55}" font-size="56" text-anchor="middle" fill="#fff" stroke="${OUT}" stroke-width="12" paint-order="stroke" opacity="${a3}">¼</text></g>`;
+    // letreiro em 3 linhas rápidas
+    const L=[['½ salada e legumes','#5FBF57',.5],['¼ proteína','#C9783A',1.0],['¼ arroz/macarrão','#E9A93A',1.5]];
+    L.forEach((l,i)=>{const k=prog(u,l[2],l[2]+.25); if(k>0) s+=title([[l[0],'#fff']],540,1290+i*90,70,k,'#fff','middle',l[1]==='#5FBF57'?'#1d5e1a':OUT);});
+    s+=shadow(160,1885,90)+ze(160,1880,.9,POSE.point(t),t,t>2.6&&t<4.4,'happy');
+    s+=pneu(940,1830,.55,t,'worried',false,-1);
+  } else if(t<CUTS[2]){ // S2 Zé come devagar + contador 10:00 → 00:00; Pneuzinho tamborilando
+    const u=t-CUTS[1];
+    s+=room(t,'#FFE8C9','#FFF6EA')+ze(ZX,ZY,ZS,POSE.eat(t),t,Math.sin(t*2.6)>.4,'happy')+table();
+    s+=travessa(790,1440,1)+plateTop(330,1480,1,1-prog(u,.3,2.8)*.6);
+    s+=pneuMesa(t,520,1400,.75,'smug',false,-1,true);
+    s+=pill(540,150,'PNEUZINHO #8',1,'#fff',40);
+    const k=prog(u,.05,.35);
+    s+=`<g opacity="${clamp(k*3)}"><rect x="50" y="250" width="980" height="560" rx="44" fill="${OUT}" opacity=".88"/></g>`;
+    s+=title(['Espera uns 10 min',['antes de repetir',YEL]],540,350,76,k);
+    const c=prog(u,.4,2.6), secs=Math.round((1-c)*600), mm=Math.floor(secs/60), ss=secs%60;
+    if(k>0) s+=`<text x="540" y="720" font-size="190" text-anchor="middle" fill="${c>=1?'#7CFF8A':'#fff'}" opacity="${clamp(k*3)}" font-family="monospace">${String(mm).padStart(2,'0')}:${String(ss).padStart(2,'0')}</text>`;
+  } else if(t<CUTS[3]){ // S3 Zé empurra o prato, satisfeito; Pneuzinho murcha
+    const u=t-CUTS[2];
+    s+=room(t,'#C9E6FF','#EEF7FF')+ze(ZX,ZY,ZS,POSE.full(t),t,false,'happy')+table();
+    s+=travessa(790,1440,1)+plateTop(lerp(330,460,eOut(prog(u,.1,.6))),lerp(1480,1440,eOut(prog(u,.1,.6))),1,.4);
+    const ps=lerp(.75,.42,eOut(prog(u,.4,2.2)));
+    s+=pneuMesa(t,lerp(520,640,eOut(prog(u,.1,.6))),1400+(.75-ps)*80,ps,'worried',t>8.2&&t<10.0,-1);
+    s+=pill(540,150,'PNEUZINHO #8',1,'#fff',40);
+    s+=title(['Satisfeito ✓'],300,1040,70,prog(u,.4,.7),'#fff','middle','#1d5e1a');
+    s+=bubble(t,8.2,10.45,380,560,640,['Ué...','cadê a fome?'],[640,1320],64);
+  } else if(t<CUTS[4]){ // S4 CTA de comentário
+    const u=t-CUTS[3];
+    s+=bg('#1E1E24','#2C2C36',t,false);
+    s+=`<g transform="translate(540 900) rotate(${t*10})" opacity=".14">`;
+    for(let j=0;j<12;j++) s+=`<path d="M0 0 L${Math.cos(j*30*D)*1500} ${Math.sin(j*30*D)*1500} L${Math.cos((j*30+12)*D)*1500} ${Math.sin((j*30+12)*D)*1500}Z" fill="${YEL}"/>`;
+    s+='</g>';
+    s+=title(['REPETE OU NÃO REPETE?'],540,260,72,prog(u,0,.3),'#fff','middle','#000');
+    const pk=prog(u,.2,.6), pulse=1+.04*Math.sin(t*9)*(u>.6?1:0);
+    s+=`<g transform="translate(540 560) scale(${eBack(pk)*pulse})"><rect x="-474" y="-142" width="960" height="284" rx="46" fill="#000"/>
+      <rect x="-480" y="-150" width="960" height="284" rx="46" fill="${YEL}" stroke="#000" stroke-width="6"/>
+      <text x="0" y="-62" font-size="62" text-anchor="middle" fill="${OUT}">COMENTA "PRATO"</text>
+      <text x="0" y="12" font-size="52" text-anchor="middle" fill="${OUT}">QUE EU TE MANDO MEU</text>
+      <text x="0" y="82" font-size="52" text-anchor="middle" fill="${OUT}">PRATO DE DOMINGO 🍽️</text></g>`;
+    const sk=prog(u,.8,1.1);
+    s+=`<text x="540" y="840" font-size="50" text-anchor="middle" fill="#fff" opacity="${sk}">Guia "Abdômen em 10 dias" · link na bio ↑</text>`;
+    s+=shadow(330,1600,140)+ze(330,1595,1.3,POSE.wave(t),t,false,'happy')+plateTop(560,1500,.55,1);
+    s+=pneu(820,1500,.7,t,'worried',false,-1);
+    s+=`<text x="540" y="1895" font-size="25" text-anchor="middle" fill="#9a9aa6" font-weight="500">Conteúdo educativo. Resultados variam de pessoa para pessoa.</text>`;
+  } else { // S5 loop: balão da mãe volta, Pneuzinho reinfla "Repete, Zé!..." → emenda no quadro 0
+    const u=t-CUTS[4];
+    s+=room(t)+ze(ZX,ZY,ZS,POSE.sit(t),t,false,'happy')+table();
+    s+=travessa(790,1440,1)+plateTop(330,1480,1,0);
+    const ps=lerp(.42,.75,eBack(prog(u,.4,.9)));
+    s+=pneuMesa(t,520,1400+(.75-ps)*80,ps,ps<.6?'worried':'smug',t>13.95&&t<14.95,-1);
+    s+=bubble(t,13.1,15.2,30,500,560,MOM,[-60,760],50,'#FFE3EC');
+    s+=bubble(t,13.95,15.2,420,760,620,['Repete, Zé!...'],[560,1300],60);
+    const tk=prog(u,DUR-CUTS[4]-.35,DUR-CUTS[4]);
+    if(tk>0) s+=hook(t,tk);
+  }
+  CUTS.slice(0,4).forEach(c=>s+=wipe(t,c));
+  document.getElementById('s').innerHTML=s;
+}
+window.draw=draw;
+const q=new URLSearchParams(location.search); if(q.has('t')) draw(parseFloat(q.get('t'))); else draw(0);
+</script></body></html>
