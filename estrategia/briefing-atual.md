@@ -1,79 +1,72 @@
-# Briefing 2026-12-21
-Data de validade: 2026-12-21   (o Publicador só usa se for a data de hoje)
-Tema: Pneuzinho #9 — "Salgadinho da confraternização conta?" (confraternização da firma: mesa comprida com bandeja de salgadinhos
-  genéricos — coxinha, risole, pão de queijo —, faixa "FELIZ 2027" ao fundo, gorro de Papai Noel no Zé; o Pneuzinho está DENTRO da bandeja
-  de salgadinhos querendo que o Zé pegue "dez, que é de graça"; o Zé pega UM prato pequeno, sai de perto da mesa e vai conversar;
-  o Pneuzinho fica sozinho na bandeja e murcha).
-  Tema da semana (Natal/fim de ano), dilema de comida no molde do EP007 ("X pode?"), que é o melhor Reel da conta.
-  Episódio NOVO: criar videos/ep009.mp4 e episodios/ep009.md seguindo AGENTE.md.
-Por quê (dados): Metricool lido em 21/12 ~06:20 (Reels de 07/12 a 21/12, blogId 8820160, America/Sao_Paulo).
-  EP007 (refri zero ou água, gancho PERGUNTA "REFRI ZERO PODE?", 15 s, 19/12 10:00, ~44 h): 1.256 visualizações, 1.051 de alcance,
-    20 curtidas, 1 comentário (o fixado da conta), 0 salvamentos, 0 compartilhamentos, tempo médio 8,59 s (~57%), pulo 31,5%, view rate 68,5%.
-    → Explodiu: de 180 visualizações (20/12 06:20) para 1.256 em mais 24 h — 7x. MELHOR Reel da conta de longe (2º lugar: 135).
-  EP008 (almoço de domingo, gancho POV "POV: DOMINGO NA CASA DA MÃE", 15 s, 20/12 10:00, ~20 h): 20 visualizações, 16 de alcance,
-    0 curtidas, 1 comentário (fixado), tempo médio 6,39 s (~43%), pulo 35,3%.
-    No mesmo ponto (~20 h) o EP007 tinha 180 visualizações, pulo 24,8% e 9,29 s → leitura PRELIMINAR (final em 22/12 10:00):
-    gancho POV perdeu para gancho PERGUNTA em pulo (+10,5 pp), tempo médio (−2,9 s) e alcance (16 vs 121). Domingo também pode ter pesado.
-  EP006 (intervalo, 15 s, 18/12): 135 / 116, 3 curtidas, 8,07 s, pulo 26,5%. EP003 (prancha, 22 s): 111 / 103, 7,05 s, pulo 44,2%.
-  EP001 (38 s): 85 / 76. EP002 (28 s): 28 / 26. EP004 (16/12): 0 / 0. EP005 (17/12 18:00): 1 / 1 — seguem sem distribuição (ação do dono
-    no relatório de 20/12 continua pendente).
-  Conta toda (feed + reels + stories), 14–21/12: só Reels (1 por dia); 0 posts do feed, 0 stories. Visualizações da conta 19/12 = 1.216,
-    alcance 1.038, 23 contas que interagiram (recorde; antes o máximo era 4). SEGUIDORES: continuam 1 — ganhos 0 / perdidos 0,
-    mesmo com >1.000 pessoas alcançadas. Comentários de terceiros: 0 em todos os Reels (o CTA "COMENTA 'ÁGUA'"/"COMENTA 'PRATO'" não gerou
-    nenhum em 2 tentativas). Salvamentos e compartilhamentos: 0.
-  Conclusão: o alcance já começou a vir (gancho pergunta + 15 s + 10:00); o gargalo agora é converter quem assiste em SEGUIDOR.
-    Por isso o teste de CTA de seguir (que o plano semanal deixava para terça) vem para hoje, aproveitando a onda do EP007.
-  Melhor horário (getBestTimeToPostByNetwork, instagram): segunda 21/12 — 10h = 5528 (pico), 11h = 5117, 12h = 4994, 9h = 4646, 18h = 4206;
-    terça 22/12 — 10h = 4942 (pico), 18h = 4788, 12h = 4656, 11h = 4642.
-  Tendências da semana: NÃO VERIFICADO para o Brasil. A busca achou só fontes gerais: áudios natalinos em alta na Espanha (que.es, 01/12),
-    "humor de identidade" e retrospectivas em dezembro (blog.mean.ceo), "humor do cotidiano: situação exagerada mas real" como formato
-    de compartilhamento (rafaelterra.com.br), dinâmicas de amigo secreto/confraternização citadas como busca do ano (midiamax.com.br).
-    Nenhum áudio brasileiro em alta confirmado → não usar áudio de tendência. O tema "confraternização" é coerente com o calendário, não com
-    uma trend verificada.
-Gancho (texto na tela nos primeiros 1,5 s): "SALGADINHO DA FIRMA CONTA?" — PERGUNTA (volta ao estilo do EP007). No quadro 0: Zé de gorro de
-  Papai Noel diante da mesa da confraternização, bandeja enorme de salgadinhos, e o Pneuzinho já dentro da bandeja, abraçado numa coxinha.
-  Nada de tela só com título.
-Primeira fala: Pneuzinho (0,2 s): "É de graça, Zé! Pega dez!"
+# Briefing 2026-12-22
+Data de validade: 2026-12-22   (o Publicador só usa se for a data de hoje)
+Tema: Pneuzinho #10 — "Panetone pode?" (cozinha, noite de Natal chegando: panetone genérico enorme na bancada, árvore com luzinhas ao fundo;
+  o Pneuzinho está DENTRO da caixa do panetone, com uma fruta cristalizada na cabeça, e quer que o Zé coma direto da caixa; o Zé corta UMA
+  fatia, fecha a caixa e senta pra comer com café; o Pneuzinho fica preso na caixa fechada e murcha).
+  Cumpre a promessa do EP009 ("amanhã o Pneuzinho #10 vai atacar o panetone"): por isso o panetone sai de quarta e vem para hoje;
+  o tutorial de exercícios vai para quarta 23/12 (Pneuzinho #11).
+  Episódio NOVO: criar videos/ep010.mp4 e episodios/ep010.md seguindo AGENTE.md.
+Por quê (dados): Metricool lido em 22/12 ~06:20 (Reels de 08/12 a 22/12, blogId 8820160, America/Sao_Paulo).
+  EP007 (refri, PERGUNTA "REFRI ZERO PODE?", 15 s, 19/12 10:00, ~68 h): 1.257 visualizações, 1.053 de alcance, 20 curtidas, 8,62 s (~57%),
+    pulo 31,5%. Segue o melhor da conta, mas PAROU de crescer: +1 visualização desde ontem (1.256 → 1.257).
+  EP008 (almoço, POV, 15 s, 20/12 10:00, ~44 h): 114 visualizações, 100 de alcance, 0 curtidas, 5,84 s (~39%), pulo 42,0%.
+    → Leitura quase final (48 h às 10:00): POV perdeu para PERGUNTA em pulo (+10,5 pp), tempo médio (−2,8 s), curtidas (0 vs 20) e alcance.
+    Tema e dia da semana também mudaram, então é indício e não prova. Decisão: manter PERGUNTA.
+  EP009 (salgadinho, PERGUNTA, CTA SEGUIR, 15 s, 21/12 10:00, ~20 h): 10 visualizações, 7 de alcance, 0 curtidas, 9,91 s (~66%), pulo 57,1%.
+    → SEM LEITURA: 7 pessoas não permitem concluir nada (nem o pulo alto, nem o tempo bom). O EP008 tinha 20 visualizações nesse mesmo
+    ponto e foi a 114 em mais 24 h, então ainda pode distribuir. Leitura final em 23/12 10:00.
+  EP006 (15 s): 135 / 116, 8,02 s, pulo 26,5%. EP003 (22 s): 111 / 103, 6,99 s, pulo 44,2%. EP001 (38 s): 85 / 76. EP002 (28 s): 28 / 26.
+    EP004 (16/12): 0 / 0 e EP005 (17/12 18:00): 1 / 1 — sem distribuição (checagem no app pelo dono segue pendente).
+  Salvamentos e compartilhamentos: 0 em todos os Reels. Comentários: 1 por Reel desde o EP003, provavelmente o fixado da própria conta.
+  Conta toda, 14–21/12: só Reels foram registrados pelo Metricool (0 posts do feed, 0 stories); em 13/12 houve também 3 posts do feed.
+  Seguidores: 1 no último dado disponível (20/12). Ganhos/perdidos (IGEV43/44): só há valor em 22/12 (0 / 0); 21/12 veio vazio.
+  Conclusão: o alcance típico da conta é ~100 por Reel; o EP007 foi exceção, não o novo patamar. Repetimos a fórmula dele o mais fielmente
+    possível ("X PODE?", 3 palavras ou menos, cozinha, dilema de comida) e mantemos o CTA de seguir, que ainda não foi avaliado.
+  Melhor horário (getBestTimeToPostByNetwork, instagram): terça 22/12 — 10h = 4942 (pico), 18h = 4788, 12h = 4656, 11h = 4642;
+    quarta 23/12 — 10h = 6506 (pico), 11h = 6063, 12h = 5774, 9h = 5201.
+  Tendências da semana (Reels fitness/humor BR): NÃO VERIFICADO. A busca só trouxe guias gerais e retrospectivas de 2026, nada específico
+    de Natal/fitness nem áudio em alta confirmado para esta semana → não usar áudio de tendência. Panetone entra pelo calendário.
+Gancho (texto na tela nos primeiros 1,5 s): "PANETONE PODE?" — no quadro 0: Zé diante do panetone enorme e o Pneuzinho já saindo de dentro
+  da caixa, de boca cheia. Selo pequeno "PNEUZINHO #10". Nada de tela só com título.
+Primeira fala: Pneuzinho (0,2 s): "Come da caixa, Zé! É Natal!"
 Estrutura cena a cena (com segundos):
-  0–2,5 s gancho + fala do Pneuzinho (mesa da firma, faixa "FELIZ 2027", bandeja de salgadinhos) ·
-  2,5–5 s Zé: "Um prato. Uma vez." → pega um prato PEQUENO; letreiro "Truque 1: prato pequeno, uma vez só" ·
-  5–8 s Zé se afasta da mesa e vai conversar com dois colegas (silhuetas, sem fala); letreiro "Truque 2: conversa LONGE da mesa";
-    Pneuzinho na bandeja grita "Volta aqui!" (pode ser só balão, sem voz nova se a fala estourar o tempo) ·
-  8–10,5 s Pneuzinho sozinho na bandeja vazia de gente, murcha: "Ué... sobrou só eu?" ·
-  10,5–13 s CTA de SEGUIR: "SEGUE PRA VER O PNEUZINHO #10 AMANHÃ" + seta para o botão "Seguir" do perfil + "link na bio" menor embaixo ·
-  13–15 s loop: um colega põe outra bandeja cheia na mesa, Pneuzinho reinfla e pula dentro: "É de graça, Zé!..." → corta no quadro 0.
-Duração alvo: 14–16 s (máx. 16 s)   · Final em loop: sim — termina com o Pneuzinho começando a mesma fala do quadro 0.
-Personagens e conflito: Zé (curte a festa e conversa, sem atacar a mesa) × Pneuzinho (quer comer tudo "porque é de graça").
-  Colegas: silhuetas/figurantes sem rosto definido e SEM voz. Sem Guia. Sem marca de empresa real.
-CTA no vídeo: SEGUIR — "SEGUE PRA VER O PNEUZINHO #10 AMANHÃ" (substitui o CTA de comentário do EP007/EP008). "link na bio" fica, pequeno.
-Legenda — 1ª linha (palavra-chave buscável): Confraternização de fim de ano sem exagerar: 2 truques pra quem quer perder barriga 🎄👇
+  0–2,5 s gancho + fala do Pneuzinho (cozinha, árvore ao fundo, panetone enorme) ·
+  2,5–5 s Zé: "Pode. Uma fatia." → corta UMA fatia e põe no prato; letreiro "Truque 1: fatia no prato, nunca da caixa" ·
+  5–8 s Zé FECHA a caixa com o Pneuzinho dentro e guarda no armário; letreiro "Truque 2: fecha e guarda antes de comer";
+    Pneuzinho, abafado: "Ei! Tá escuro aqui!" ·
+  8–10,5 s Zé sentado, comendo devagar com café, sorrindo; Pneuzinho espia murcho pela fresta do armário (sem fala) ·
+  10,5–13 s CTA de SEGUIR: "SEGUE PRA VER O PNEUZINHO #11 AMANHÃ" + cartão do perfil com botão "Seguir" e seta (igual ao EP009)
+    + "link na bio" menor embaixo ·
+  13–15 s loop: a porta do armário abre, a caixa cai de volta na bancada, o Pneuzinho reinfla: "Come da caixa, Zé!..." → corta no quadro 0.
+Duração alvo: 15 s (máx. 16 s)   · Final em loop: sim — termina com o Pneuzinho começando a mesma fala do quadro 0.
+Personagens e conflito: Zé (come e aproveita, sem drama) × Pneuzinho (quer a caixa inteira). Sem Guia, sem figurantes, sem marca real.
+CTA no vídeo: SEGUIR — "SEGUE PRA VER O PNEUZINHO #11 AMANHÃ" (único CTA grande). "link na bio" pequeno.
+Legenda — 1ª linha (palavra-chave buscável): Panetone pode pra quem quer perder barriga? Pode, com 2 truques 🎄👇
 Legenda — corpo/CTA de comentário (palavra-gatilho):
-  "É de graça, Zé!" — o Pneuzinho adora uma mesa de confraternização 😅 Dá pra curtir a festa da firma sem passar a noite na bandeja:
-  🍽️ Truque 1: pega UM prato pequeno e monta de uma vez só
-  🗣️ Truque 2: vai conversar longe da mesa — perto da bandeja a mão vai sozinha
-  Uma festa não estraga nada e um prato não resolve nada: o resultado vem do conjunto — treino + alimentação + sono, todo dia.
+  "Come da caixa, Zé!" — o Pneuzinho mora dentro do panetone 😅 Dá pra aproveitar sem comer no automático:
+  🍽️ Truque 1: corta a fatia e põe no prato — direto da caixa ninguém sabe quanto comeu
+  📦 Truque 2: fecha e guarda antes de sentar pra comer
+  ☕ Senta, come devagar e aproveita
+  Uma fatia não estraga nada e nenhum truque faz milagre: o resultado vem do conjunto — treino + alimentação + sono.
   O plano de 10 dias (15 min por dia + dicas de alimentação e sono) está no guia "Abdômen em 10 dias" 👉 link na bio
-  ➕ Segue o @10diasparaoabdomen: amanhã tem Pneuzinho #10.
-  💬 E aí, qual salgadinho é o seu ponto fraco? Coxinha, risole ou pão de queijo?
-  (Sem palavra-gatilho hoje — a variável é o CTA de seguir; a pergunta final é só conversa, não é "comenta X que eu te mando".)
-Hashtags (3–5): #confraternizacao #abdomen #emagrecimentosaudavel #fimdeano #vidasaudavel
-Primeiro comentário (fixar): "Segue aí que amanhã o Pneuzinho #10 vai atacar o panetone 🎄 — e qual salgadinho é o seu ponto fraco? 🥟 — Pneuzinho"
-  (Lembrete de métrica: este comentário conta 1 no Metricool; comentário de terceiros = total − 1.)
+  ➕ Segue o @10diasparaoabdomen: amanhã tem Pneuzinho #11.
+  💬 Panetone de fruta ou de chocolate?
+  (Sem palavra-gatilho: a variável é o CTA de seguir; a pergunta final é só conversa.)
+Hashtags (3–5): #panetone #natal #abdomen #emagrecimentosaudavel #vidasaudavel
+Primeiro comentário (fixar): "Fruta cristalizada: ama ou cata tudo? 🎄 Amanhã, no #11, o Zé treina na casa da família e eu vou atrapalhar 😏 — Pneuzinho"
+  (Este comentário conta 1 no Metricool; comentário de terceiros = total − 1.)
 Formato: REEL (instagramData.type "REEL", showReelOnFeed true — NÃO TRIAL_REEL)   · Horário: 10:00
-  Antes de agendar: getScheduledPosts de 21/12 para não duplicar (às 06:20 não havia nada agendado para 21–22/12). Depois: conferir que o
+  Antes de agendar: getScheduledPosts de 22/12 para não duplicar (às 06:20 não havia nada agendado para 22–23/12). Depois: conferir que o
   status não é ERROR.
-Não fazer: gancho POV (perdeu na leitura preliminar); TRIAL_REEL (conta sem o mínimo de seguidores — ERROR em 15/12); tela de título parada;
-  passar de 16 s; CTA de comentário com palavra-gatilho (hoje o CTA é SEGUIR — um CTA só na tela); "follow for follow", "segue que eu
-  sigo de volta", sorteio ou qualquer troca de seguidores; falar em "culpa", "jacar", "pecado", "comida proibida", "enfiar o pé na jaca" ou
-  contar calorias; números inventados; prometer "barriga chapada" ou resultado em X dias; "queima gordura da barriga"; marcas reais de comida
-  ou nome de empresa real; ridicularizar colegas; álcool em destaque (não mostrar bebida alcoólica); mudar horário, duração, gancho (pergunta),
-  formato ou estilo do loop em relação ao EP007.
-Experimento do dia (1 variável testada por vez): CTA — SEGUIR ("SEGUE PRA VER O PNEUZINHO #10 AMANHÃ") vs. COMENTÁRIO com palavra-gatilho
-  (EP007 "COMENTA 'ÁGUA'", EP008 "COMENTA 'PRATO'": 0 comentários de terceiros e 0 seguidores ganhos).
-  Mantidos iguais ao EP007 (controle): gancho PERGUNTA na tela + ação + fala no quadro 0, REEL, 10:00, ~15 s, sem Guia, loop.
-  O tema muda (série numerada exige; não é a variável).
-  Métrica de sucesso (48 h, até 23/12 10:00): ≥ 3 seguidores ganhos (IGEV43) no período 21–23/12 — principal; secundário: retenção não cai
-  em relação ao EP007 (pulo ≤ 31,5%, tempo médio ≥ 8 s) — se o CTA de seguir derrubar o tempo médio, ele está longo demais.
-  Comparar também seguidores ganhos por 1.000 de alcance (EP007: 0 / 1.051).
-  Ajuste na semana: o teste de "CTA de seguir" saiu de terça; terça 22/12 fica com o tutorial salvável e o teste de DURAÇÃO (10–12 s),
-  ou repetição do CTA de seguir se ele ganhar — decidir amanhã com os números.
+Não fazer: gancho POV; TRIAL_REEL (conta sem o mínimo de seguidores — ERROR em 15/12); tela de título parada; passar de 16 s; segundo CTA
+  grande na tela; CTA com palavra-gatilho; "segue que eu sigo de volta", sorteio ou troca de seguidores; "culpa", "jacar", "pecado",
+  "comida proibida", contar calorias; números inventados; prometer resultado em X dias ou "queima gordura da barriga"; marca real de
+  panetone; reutilizar o cenário da firma do EP009; mudar horário, duração ou formato.
+Experimento do dia (1 variável testada por vez): CTA de SEGUIR — 2ª leitura (o EP009 ainda não tem alcance para avaliar), vs. CTA de
+  COMENTÁRIO do EP007 (0 seguidores ganhos registrados com 1.053 de alcance).
+  Controle igual ao EP007: gancho "X PODE?", REEL, 10:00, 15 s, cozinha, sem Guia, loop. O tema muda porque a série exige.
+  Métrica de sucesso (48 h, até 24/12 10:00): ≥ 1 seguidor ganho com alcance ≥ 100. Secundário: pulo ≤ 31,5% e tempo médio ≥ 8 s.
+  Se o alcance ficar < 100, registrar como "sem leitura", não como derrota do CTA. EP009 e EP010 se sobrepõem no tempo: seguidores ganhos
+  valem para o CTA de seguir como um todo, sem atribuir a um vídeo.
+  Próximo passo: qua 23/12 = Pneuzinho #11, "3 exercícios de 5 min na casa da família" (tutorial salvável), já anunciado no 1º comentário;
+  a variável de amanhã será decidida com a leitura de 48 h do EP009.
