@@ -1,72 +1,74 @@
-# Briefing 2026-12-22
-Data de validade: 2026-12-22   (o Publicador só usa se for a data de hoje)
-Tema: Pneuzinho #10 — "Panetone pode?" (cozinha, noite de Natal chegando: panetone genérico enorme na bancada, árvore com luzinhas ao fundo;
-  o Pneuzinho está DENTRO da caixa do panetone, com uma fruta cristalizada na cabeça, e quer que o Zé coma direto da caixa; o Zé corta UMA
-  fatia, fecha a caixa e senta pra comer com café; o Pneuzinho fica preso na caixa fechada e murcha).
-  Cumpre a promessa do EP009 ("amanhã o Pneuzinho #10 vai atacar o panetone"): por isso o panetone sai de quarta e vem para hoje;
-  o tutorial de exercícios vai para quarta 23/12 (Pneuzinho #11).
-  Episódio NOVO: criar videos/ep010.mp4 e episodios/ep010.md seguindo AGENTE.md.
-Por quê (dados): Metricool lido em 22/12 ~06:20 (Reels de 08/12 a 22/12, blogId 8820160, America/Sao_Paulo).
-  EP007 (refri, PERGUNTA "REFRI ZERO PODE?", 15 s, 19/12 10:00, ~68 h): 1.257 visualizações, 1.053 de alcance, 20 curtidas, 8,62 s (~57%),
-    pulo 31,5%. Segue o melhor da conta, mas PAROU de crescer: +1 visualização desde ontem (1.256 → 1.257).
-  EP008 (almoço, POV, 15 s, 20/12 10:00, ~44 h): 114 visualizações, 100 de alcance, 0 curtidas, 5,84 s (~39%), pulo 42,0%.
-    → Leitura quase final (48 h às 10:00): POV perdeu para PERGUNTA em pulo (+10,5 pp), tempo médio (−2,8 s), curtidas (0 vs 20) e alcance.
-    Tema e dia da semana também mudaram, então é indício e não prova. Decisão: manter PERGUNTA.
-  EP009 (salgadinho, PERGUNTA, CTA SEGUIR, 15 s, 21/12 10:00, ~20 h): 10 visualizações, 7 de alcance, 0 curtidas, 9,91 s (~66%), pulo 57,1%.
-    → SEM LEITURA: 7 pessoas não permitem concluir nada (nem o pulo alto, nem o tempo bom). O EP008 tinha 20 visualizações nesse mesmo
-    ponto e foi a 114 em mais 24 h, então ainda pode distribuir. Leitura final em 23/12 10:00.
-  EP006 (15 s): 135 / 116, 8,02 s, pulo 26,5%. EP003 (22 s): 111 / 103, 6,99 s, pulo 44,2%. EP001 (38 s): 85 / 76. EP002 (28 s): 28 / 26.
-    EP004 (16/12): 0 / 0 e EP005 (17/12 18:00): 1 / 1 — sem distribuição (checagem no app pelo dono segue pendente).
-  Salvamentos e compartilhamentos: 0 em todos os Reels. Comentários: 1 por Reel desde o EP003, provavelmente o fixado da própria conta.
-  Conta toda, 14–21/12: só Reels foram registrados pelo Metricool (0 posts do feed, 0 stories); em 13/12 houve também 3 posts do feed.
-  Seguidores: 1 no último dado disponível (20/12). Ganhos/perdidos (IGEV43/44): só há valor em 22/12 (0 / 0); 21/12 veio vazio.
-  Conclusão: o alcance típico da conta é ~100 por Reel; o EP007 foi exceção, não o novo patamar. Repetimos a fórmula dele o mais fielmente
-    possível ("X PODE?", 3 palavras ou menos, cozinha, dilema de comida) e mantemos o CTA de seguir, que ainda não foi avaliado.
-  Melhor horário (getBestTimeToPostByNetwork, instagram): terça 22/12 — 10h = 4942 (pico), 18h = 4788, 12h = 4656, 11h = 4642;
-    quarta 23/12 — 10h = 6506 (pico), 11h = 6063, 12h = 5774, 9h = 5201.
-  Tendências da semana (Reels fitness/humor BR): NÃO VERIFICADO. A busca só trouxe guias gerais e retrospectivas de 2026, nada específico
-    de Natal/fitness nem áudio em alta confirmado para esta semana → não usar áudio de tendência. Panetone entra pelo calendário.
-Gancho (texto na tela nos primeiros 1,5 s): "PANETONE PODE?" — no quadro 0: Zé diante do panetone enorme e o Pneuzinho já saindo de dentro
-  da caixa, de boca cheia. Selo pequeno "PNEUZINHO #10". Nada de tela só com título.
-Primeira fala: Pneuzinho (0,2 s): "Come da caixa, Zé! É Natal!"
+# Briefing 2026-12-23
+Data de validade: 2026-12-23   (o Publicador só usa se for a data de hoje)
+Tema: Pneuzinho #11 — "Dá pra treinar no Natal?" (quarto de hóspedes na casa da família: mala aberta, colchão no chão, árvore com luzinhas
+  visível pela porta; o Zé faz 3 exercícios em 5 min num tapete e o Pneuzinho, de touca de dormir, tenta atrapalhar em cada um).
+  Cumpre o anunciado no 1º comentário do EP010 ("o Zé treina na casa da família e eu vou atrapalhar").
+  Parente próximo do EP006 (treino no intervalo, 18/12): por isso cenário e exercícios são outros. Não repetir cadeira, escritório nem dead bug.
+  Episódio NOVO: criar videos/ep011.mp4 e episodios/ep011.md seguindo AGENTE.md.
+Por quê (dados): Metricool lido em 23/12 ~06:20 (Reels de 09/12 a 23/12, blogId 8820160, America/Sao_Paulo).
+  EP009 (salgadinho, PERGUNTA, CTA SEGUIR, 15 s, 21/12 10:00, ~44 h): 198 visualizações, 156 de alcance, 2 curtidas, 8,80 s (~59%),
+    pulo 36,5%. → 2º melhor alcance da conta. Ontem tinha 7 de alcance: a distribuição veio no 2º dia, como no EP007 e no EP008.
+  EP010 (panetone, PERGUNTA, CTA SEGUIR, 15 s, 22/12 10:00, ~20 h): 8 visualizações, 4 de alcance, 0 curtidas, 11,67 s, pulo sem dado.
+    → SEM LEITURA (4 pessoas). Status PUBLISHED no Metricool. Leitura final em 24/12 10:00.
+  EP007 (refri, PERGUNTA, 15 s): 1.257 / 1.053, 20 curtidas, 8,61 s (~57%), pulo 31,5% — parado desde 21/12; segue o melhor.
+  EP008 (almoço, POV, 15 s, leitura final >48 h): 115 / 101, 0 curtidas, 5,78 s (~39%), pulo 41,6%. POV pior que PERGUNTA nos Reels de 15 s;
+    tema e dia também mudaram, então é indício e não prova.
+  EP006 (15 s): 135 / 116, 3 curtidas, 7,95 s, pulo 26,5%. EP003 (22 s): 111 / 103, 6,99 s, pulo 44,2%. EP001 (38 s): 85 / 76.
+    EP002 (28 s): 28 / 26. EP004: 0 / 0 e EP005: 1 / 1 — sem distribuição (checagem no app pelo dono segue pendente).
+  Salvamentos e compartilhamentos: 0 em todos. Comentários: no máximo 1 por Reel, provavelmente o fixado da própria conta.
+  Conta toda, 14–22/12: só Reels registrados (0 posts do feed; stories sem registro). Em 13/12 houve também 3 posts do feed.
+  Seguidores: 1 até 21/12 (último dado). Ganhos/perdidos (IGEV43/44): só 23/12 tem valor (0 / 0), 22/12 veio vazio.
+    → CTA de seguir (EP009): nenhum seguidor registrado com 156 de alcance. Leitura parcial, não derrota definitiva.
+  ACHADO QUE DEFINE HOJE: nos Reels de 15 s o CTA entra aos 10,5 s, mas o tempo médio assistido é 8,6–8,8 s (EP007 e EP009).
+    Provavelmente boa parte do público sai antes de ver o pedido para seguir. Encurtar para 12 s traz o CTA para 7,5 s.
+  Melhor horário (getBestTimeToPostByNetwork, instagram): quarta 23/12 — 10h = 6506 (pico), 11h = 6063, 12h = 5774, 9h = 5201;
+    quinta 24/12 — 10h = 6275 (pico), 12h = 5730, 11h = 5713, 18h = 5078.
+  Tendências da semana (Reels fitness/humor BR): NÃO VERIFICADO. A busca só trouxe guias gerais de 2026 e uma lista de músicas de novembro
+    sem faixas visíveis → não usar áudio de tendência. O tema vem do calendário.
+Gancho (texto na tela nos primeiros 1,5 s): "DÁ PRA TREINAR NO NATAL?" — PERGUNTA. No quadro 0: Zé JÁ na prancha no tapete do quarto de
+  hóspedes e o Pneuzinho deitado no colchão ao lado, de touca, rindo. Selo pequeno "PNEUZINHO #11". Nada de tela só com título.
+Primeira fala: Pneuzinho (0,2 s): "Treinar no Natal, Zé? Deita aqui!"
 Estrutura cena a cena (com segundos):
-  0–2,5 s gancho + fala do Pneuzinho (cozinha, árvore ao fundo, panetone enorme) ·
-  2,5–5 s Zé: "Pode. Uma fatia." → corta UMA fatia e põe no prato; letreiro "Truque 1: fatia no prato, nunca da caixa" ·
-  5–8 s Zé FECHA a caixa com o Pneuzinho dentro e guarda no armário; letreiro "Truque 2: fecha e guarda antes de comer";
-    Pneuzinho, abafado: "Ei! Tá escuro aqui!" ·
-  8–10,5 s Zé sentado, comendo devagar com café, sorrindo; Pneuzinho espia murcho pela fresta do armário (sem fala) ·
-  10,5–13 s CTA de SEGUIR: "SEGUE PRA VER O PNEUZINHO #11 AMANHÃ" + cartão do perfil com botão "Seguir" e seta (igual ao EP009)
+  0–2 s gancho + fala do Pneuzinho (Zé já em prancha) ·
+  2–3,8 s Zé: "Cinco minutos!" → letreiro "1. PRANCHA · 30 s"; Pneuzinho abana um travesseiro na frente dele ·
+  3,8–5,6 s letreiro "2. BICICLETA NO AR · 30 s" (pose bike, devagar); Pneuzinho tenta acompanhar e se enrola na coberta ·
+  5,6–7,5 s letreiro "3. ESCALADOR DEVAGAR · 30 s" (pose climber); embaixo "2 voltas = 5 min"; Pneuzinho murcha: "Já acabou?!" ·
+  7,5–10 s CTA de SEGUIR: "SEGUE PRA VER O PNEUZINHO #12 AMANHÃ" + cartão do perfil com botão "Seguir" e seta (igual ao EP010)
     + "link na bio" menor embaixo ·
-  13–15 s loop: a porta do armário abre, a caixa cai de volta na bancada, o Pneuzinho reinfla: "Come da caixa, Zé!..." → corta no quadro 0.
-Duração alvo: 15 s (máx. 16 s)   · Final em loop: sim — termina com o Pneuzinho começando a mesma fala do quadro 0.
-Personagens e conflito: Zé (come e aproveita, sem drama) × Pneuzinho (quer a caixa inteira). Sem Guia, sem figurantes, sem marca real.
-CTA no vídeo: SEGUIR — "SEGUE PRA VER O PNEUZINHO #11 AMANHÃ" (único CTA grande). "link na bio" pequeno.
-Legenda — 1ª linha (palavra-chave buscável): Panetone pode pra quem quer perder barriga? Pode, com 2 truques 🎄👇
+  10–12 s loop: Zé volta para a prancha, Pneuzinho reinfla no colchão: "Treinar no Natal, Zé?..." → corta no quadro 0.
+  Letreiros curtos e grandes: cada exercício fica só ~1,8 s na tela. O descanso (20 s) vai apenas na legenda.
+Duração alvo: 12 s (mín. 11, máx. 12,5)   · Final em loop: sim — termina com o Pneuzinho começando a mesma fala do quadro 0.
+Personagens e conflito: Zé (resolve em 5 min e volta pra festa) × Pneuzinho (quer que ele fique deitado). Sem Guia, sem figurantes.
+  Máximo 3 falas novas; a fala do loop é corte da primeira. Usar as poses prontas plank, bike e climber.
+CTA no vídeo: SEGUIR — "SEGUE PRA VER O PNEUZINHO #12 AMANHÃ" (único CTA grande; mesmo texto e visual do EP010). "link na bio" pequeno.
+Legenda — 1ª linha (palavra-chave buscável): Treino de abdômen em casa no Natal: 3 exercícios em 5 minutos, sem equipamento 🎄👇
 Legenda — corpo/CTA de comentário (palavra-gatilho):
-  "Come da caixa, Zé!" — o Pneuzinho mora dentro do panetone 😅 Dá pra aproveitar sem comer no automático:
-  🍽️ Truque 1: corta a fatia e põe no prato — direto da caixa ninguém sabe quanto comeu
-  📦 Truque 2: fecha e guarda antes de sentar pra comer
-  ☕ Senta, come devagar e aproveita
-  Uma fatia não estraga nada e nenhum truque faz milagre: o resultado vem do conjunto — treino + alimentação + sono.
+  "Deita aqui, Zé!" — o Pneuzinho não tira folga nem na casa da família 😅 Cabe no quarto de hóspedes:
+  1️⃣ Prancha — 30 s
+  2️⃣ Bicicleta no ar, devagar — 30 s
+  3️⃣ Escalador devagar — 30 s
+  ⏱️ Descansa 20 s entre um e outro e faz 2 voltas: dá 5 minutos
+  Sentiu dor? Para. Prancha com os joelhos no chão também vale.
+  Cinco minutos não secam a barriga e não "compensam" a ceia: servem pra manter o hábito. O resultado vem do conjunto — treino + alimentação + sono.
   O plano de 10 dias (15 min por dia + dicas de alimentação e sono) está no guia "Abdômen em 10 dias" 👉 link na bio
-  ➕ Segue o @10diasparaoabdomen: amanhã tem Pneuzinho #11.
-  💬 Panetone de fruta ou de chocolate?
-  (Sem palavra-gatilho: a variável é o CTA de seguir; a pergunta final é só conversa.)
-Hashtags (3–5): #panetone #natal #abdomen #emagrecimentosaudavel #vidasaudavel
-Primeiro comentário (fixar): "Fruta cristalizada: ama ou cata tudo? 🎄 Amanhã, no #11, o Zé treina na casa da família e eu vou atrapalhar 😏 — Pneuzinho"
+  ➕ Segue o @10diasparaoabdomen: amanhã tem Pneuzinho #12.
+  💬 Você treina na semana do Natal ou dá uma pausa?
+  (Sem palavra-gatilho: mesmo modelo do EP009/EP010; a pergunta final é só conversa.)
+Hashtags (3–5): #treinoemcasa #abdomen #natal #treinorapido #vidasaudavel
+Primeiro comentário (fixar): "Time treino ou time colchão? 🛏️ Amanhã, no #12, eu vou sentar na ceia do Zé 🎄 — Pneuzinho"
   (Este comentário conta 1 no Metricool; comentário de terceiros = total − 1.)
 Formato: REEL (instagramData.type "REEL", showReelOnFeed true — NÃO TRIAL_REEL)   · Horário: 10:00
-  Antes de agendar: getScheduledPosts de 22/12 para não duplicar (às 06:20 não havia nada agendado para 22–23/12). Depois: conferir que o
+  Antes de agendar: getScheduledPosts de 23/12 para não duplicar (às 06:20 não havia nada agendado para 23–25/12). Depois: conferir que o
   status não é ERROR.
-Não fazer: gancho POV; TRIAL_REEL (conta sem o mínimo de seguidores — ERROR em 15/12); tela de título parada; passar de 16 s; segundo CTA
-  grande na tela; CTA com palavra-gatilho; "segue que eu sigo de volta", sorteio ou troca de seguidores; "culpa", "jacar", "pecado",
-  "comida proibida", contar calorias; números inventados; prometer resultado em X dias ou "queima gordura da barriga"; marca real de
-  panetone; reutilizar o cenário da firma do EP009; mudar horário, duração ou formato.
-Experimento do dia (1 variável testada por vez): CTA de SEGUIR — 2ª leitura (o EP009 ainda não tem alcance para avaliar), vs. CTA de
-  COMENTÁRIO do EP007 (0 seguidores ganhos registrados com 1.053 de alcance).
-  Controle igual ao EP007: gancho "X PODE?", REEL, 10:00, 15 s, cozinha, sem Guia, loop. O tema muda porque a série exige.
-  Métrica de sucesso (48 h, até 24/12 10:00): ≥ 1 seguidor ganho com alcance ≥ 100. Secundário: pulo ≤ 31,5% e tempo médio ≥ 8 s.
-  Se o alcance ficar < 100, registrar como "sem leitura", não como derrota do CTA. EP009 e EP010 se sobrepõem no tempo: seguidores ganhos
-  valem para o CTA de seguir como um todo, sem atribuir a um vídeo.
-  Próximo passo: qua 23/12 = Pneuzinho #11, "3 exercícios de 5 min na casa da família" (tutorial salvável), já anunciado no 1º comentário;
-  a variável de amanhã será decidida com a leitura de 48 h do EP009.
+Não fazer: gancho POV; TRIAL_REEL (conta sem o mínimo de seguidores — ERROR em 15/12); tela de título parada; passar de 12,5 s; segundo CTA
+  grande na tela (nada de "SALVA" no vídeo); mudar texto ou visual do CTA em relação ao EP010; palavra-gatilho; troca de seguidores ou sorteio;
+  dizer que o treino "compensa", "queima" ou "apaga" a ceia; "culpa", "jacar", "pecado"; contar calorias; prometer resultado em X dias ou
+  perda de gordura localizada; piada com sogra ou parentes; mudar horário ou formato.
+Experimento do dia (1 variável testada por vez): DURAÇÃO — 12 s vs. 15 s (EP009/EP010), o que antecipa o CTA de seguir de 10,5 s para 7,5 s.
+  Mantidos iguais ao EP009/EP010: gancho PERGUNTA + ação + fala no quadro 0, CTA de seguir, REEL, 10:00, sem Guia, loop.
+  O tema muda (de comida para treino) porque a série exige; isso pode influenciar o resultado e precisa constar na leitura.
+  Métrica de sucesso (48 h, até 25/12 10:00, só com alcance ≥ 100): tempo médio ≥ 8 s (≥ 67% de 12 s; o EP009 fez ~59% de 15 s) e
+  pulo ≤ 36,5%. Secundário: ≥ 1 seguidor ganho na conta (não dá para atribuir a um vídeo só).
+  Alcance < 100 em 48 h = "sem leitura". Não julgar com ~20 h: EP008, EP009 e EP010 começaram com ≤ 16 de alcance.
+  Próximo passo: qui 24/12 = Pneuzinho #12, "Ceia de Natal: monta o prato e curte", já anunciado no 1º comentário. Variável a decidir amanhã
+  com a leitura de 48 h do EP010.
